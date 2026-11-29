@@ -1,0 +1,277 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics
+Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/29 14:17:43 WARN Utils: Your hostname, vm, resolves to a loopback address: 127.0.0.1; using 192.0.2.2 instead (on interface eth0)
+26/11/29 14:17:43 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/usr/local/lib/python3.12/dist-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/11/29 14:17:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+======== 3a. Schema and structure ========
+root
+ |-- transaction_id: string (nullable = true)
+ |-- product_name: string (nullable = true)
+ |-- category: string (nullable = true)
+ |-- store_location: string (nullable = true)
+ |-- quantity_sold: integer (nullable = true)
+ |-- unit_price: double (nullable = true)
+ |-- transaction_date: date (nullable = true)
+
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                Row count: 2000 | Columns: 7
++--------------+------------+-----------+--------------+-------------+----------+----------------+
+|transaction_id|product_name|category   |store_location|quantity_sold|unit_price|transaction_date|
++--------------+------------+-----------+--------------+-------------+----------+----------------+
+|T00001        |Laptop      |Electronics|Mumbai        |1            |56328.53  |2026-04-25      |
+|T00002        |Tablet      |Electronics|Delhi         |2            |17256.49  |2026-01-17      |
+|T00003        |Smartphone  |Electronics|Kolkata       |3            |21411.85  |2026-01-14      |
+|T00004        |Sneakers    |Clothing   |Pune          |10           |2721.72   |2026-05-23      |
+|T00005        |Smartphone  |Electronics|Mumbai        |2            |22435.91  |2026-05-23      |
++--------------+------------+-----------+--------------+-------------+----------+----------------+
+only showing top 5 rows
++-------+-----------------+-----------------+
+|summary|    quantity_sold|       unit_price|
++-------+-----------------+-----------------+
+|  count|             1997|             1998|
+|   mean| 6.43365047571357|6024.035410410399|
+| stddev|4.540645799064391|11130.12517609401|
+|    min|                1|           332.73|
+|    max|               15|         57698.91|
++-------+-----------------+-----------------+
+
+
+======== 3b. Missing / invalid values ========
++--------------+------------+--------+--------------+-------------+----------+----------------+
+|transaction_id|product_name|category|store_location|quantity_sold|unit_price|transaction_date|
++--------------+------------+--------+--------------+-------------+----------+----------------+
+|             0|           5|       0|             2|            3|         2|               0|
++--------------+------------+--------+--------------+-------------+----------+----------------+
+
+Invalid (<=0 qty/price) rows: 0
+Rows with at least one null:
++--------------+----------------+--------------+--------------+-------------+----------+----------------+
+|transaction_id|product_name    |category      |store_location|quantity_sold|unit_price|transaction_date|
++--------------+----------------+--------------+--------------+-------------+----------+----------------+
+|T00265        |Smart Watch     |Electronics   |Mumbai        |NULL         |8296.42   |2026-06-23      |
+|T00643        |Sneakers        |Clothing      |Delhi         |NULL         |2811.79   |2026-09-09      |
+|T00752        |NULL            |Home & Kitchen|Chennai       |1            |2350.88   |2026-10-08      |
+|T00903        |NULL            |Sports        |Hyderabad     |14           |2298.06   |2026-03-31      |
+|T01050        |Air Fryer       |Home & Kitchen|NULL          |1            |6736.78   |2026-05-30      |
+|T01270        |NULL            |Sports        |Pune          |7            |2183.65   |2026-09-03      |
+|T01280        |Smart Watch     |Electronics   |NULL          |3            |7892.47   |2026-01-21      |
+|T01394        |Yoga Mat        |Sports        |Hyderabad     |10           |NULL      |2026-02-17      |
+|T01731        |NULL            |Sports        |Hyderabad     |9            |1126.6    |2026-10-28      |
+|T01756        |Basmati Rice 5kg|Grocery       |Kolkata       |NULL         |682.01    |2026-07-17      |
+|T01879        |Jacket          |Clothing      |Bengaluru     |7            |NULL      |2026-07-11      |
+|T01950        |NULL            |Clothing      |Kolkata       |11           |2702.06   |2026-06-04      |
++--------------+----------------+--------------+--------------+-------------+----------+----------------+
+
+Rows after dropping nulls: 1988
+
+======== 3c. Total sales amount per transaction ========
++--------------+--------------+-------------+----------+------------+
+|transaction_id|  product_name|quantity_sold|unit_price|total_amount|
++--------------+--------------+-------------+----------+------------+
+|        T00001|        Laptop|            1|  56328.53|    56328.53|
+|        T00002|        Tablet|            2|  17256.49|    34512.98|
+|        T00003|    Smartphone|            3|  21411.85|    64235.55|
+|        T00004|      Sneakers|           10|   2721.72|     27217.2|
+|        T00005|    Smartphone|            2|  22435.91|    44871.82|
+|        T00006|        Jacket|            7|   3360.77|    23525.39|
+|        T00007|     Air Fryer|            3|   6699.63|    20098.89|
+|        T00008|   Smart Watch|            2|   7663.04|    15326.08|
+|        T00009|Microwave Oven|            1|   9694.34|     9694.34|
+|        T00010| Mixer Grinder|           14|    3313.7|     46391.8|
++--------------+--------------+-------------+----------+------------+
+only showing top 10 rows
+
+======== 3d. Total revenue by category ========
++--------------+-------------+
+|category      |total_revenue|
++--------------+-------------+
+|Electronics   |17,469,565.56|
+|Home & Kitchen|7,851,427.12 |
+|Clothing      |6,740,941.53 |
+|Sports        |4,476,626.47 |
+|Grocery       |2,157,328.27 |
++--------------+-------------+
+
+
+======== 3e. Top 5 best-selling products (by quantity sold) ========
++----------------+----------+----------+
+|product_name    |units_sold|revenue   |
++----------------+----------+----------+
+|Olive Oil 1L    |1215      |1094571.71|
+|Football        |1136      |1250953.32|
+|Cricket Bat     |1130      |2483194.82|
+|Tea Pack        |1098      |384060.78 |
+|Basmati Rice 5kg|1044      |678695.78 |
++----------------+----------+----------+
+
+
+======== 3f. Location-wise revenue ========
++--------------+-------------+
+|store_location|total_revenue|
++--------------+-------------+
+|Kolkata       |6,184,348.55 |
+|Hyderabad     |6,001,871.32 |
+|Delhi         |5,833,228.34 |
+|Bengaluru     |5,738,831.29 |
+|Mumbai        |5,167,665.30 |
+|Chennai       |5,007,357.35 |
+|Pune          |4,762,586.80 |
++--------------+-------------+
+
+
+======== 3g. Transactions with total amount > Rs 10,000 ========
+Count: 1121
++--------------+------------+--------------+------------+
+|transaction_id|product_name|store_location|total_amount|
++--------------+------------+--------------+------------+
+|        T01018|      Laptop|       Kolkata|   172968.78|
+|        T01836|      Laptop|     Bengaluru|   172918.83|
+|        T01206|      Laptop|       Kolkata|   172235.34|
+|        T01438|      Laptop|     Hyderabad|   171981.36|
+|        T00235|      Laptop|     Hyderabad|   170821.08|
+|        T00854|      Laptop|          Pune|   170768.19|
+|        T00754|      Laptop|        Mumbai|   170531.34|
+|        T01590|      Laptop|     Hyderabad|   170158.62|
+|        T00511|      Laptop|        Mumbai|   169437.75|
+|        T01706|      Laptop|       Chennai|   167291.31|
++--------------+------------+--------------+------------+
+only showing top 10 rows
+
+======== 4. Grouping, aggregation, sorting and filtering ========
+Category x Store revenue (top 10):
++--------------+--------------+----------+------------+----------+
+|category      |store_location|revenue   |transactions|avg_ticket|
++--------------+--------------+----------+------------+----------+
+|Electronics   |Hyderabad     |3099049.16|60          |51650.82  |
+|Electronics   |Kolkata       |3050847.15|64          |47669.49  |
+|Electronics   |Delhi         |2510976.19|53          |47376.91  |
+|Electronics   |Pune          |2279448.37|65          |35068.44  |
+|Electronics   |Mumbai        |2260128.98|54          |41854.24  |
+|Electronics   |Bengaluru     |2223633.16|50          |44472.66  |
+|Electronics   |Chennai       |2045482.55|49          |41744.54  |
+|Home & Kitchen|Bengaluru     |1414091.88|69          |20494.09  |
+|Home & Kitchen|Kolkata       |1314144.47|66          |19911.28  |
+|Clothing      |Bengaluru     |1237256.28|57          |21706.25  |
++--------------+--------------+----------+------------+----------+
+only showing top 10 rows
+Monthly revenue trend:
++-------+----------+
+|  month|   revenue|
++-------+----------+
+|2026-01|3353374.29|
+|2026-02| 3933459.3|
+|2026-03|3729589.81|
+|2026-04|3367905.81|
+|2026-05|3182019.04|
+|2026-06|3628320.73|
+|2026-07| 3864227.6|
+|2026-08|3259643.26|
+|2026-09|3343768.82|
+|2026-10|4291031.67|
+|2026-11|2742548.62|
++-------+----------+
+
+Categories with revenue > 5 million (HAVING-style filter):
++--------------+-------------+
+|category      |rev          |
++--------------+-------------+
+|Electronics   |1.746956556E7|
+|Home & Kitchen|7851427.12   |
+|Clothing      |6740941.53   |
++--------------+-------------+
+
+Min / Max / Avg transaction value:
++------+---------+--------+
+|   min|      max|     avg|
++------+---------+--------+
+|333.91|172968.78|19464.73|
++------+---------+--------+
+
+
+======== 5. RDD vs DataFrame: category revenue ========
+[Stage 44:>                                                         (0 + 1) / 1]                                                                                RDD result:
+  Electronics       17,469,565.56
+  Home & Kitchen     7,851,427.12
+  Clothing           6,740,941.53
+  Sports             4,476,626.47
+  Grocery            2,157,328.27
+RDD time: 0.715s
+DataFrame time: 0.382s
+(Timings on a 2,000-row file are dominated by JVM/Python start-up; the optimizer advantage appears on large data.)
+
+======== 6. Execution plans (also visible in Spark UI -> SQL tab) ========
+== Parsed Logical Plan ==
+'Aggregate ['store_location], ['store_location, 'sum('total_amount) AS rev#3718]
++- Filter (category#2 = Electronics)
+   +- Project [transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6, round((cast(quantity_sold#4 as double) * unit_price#5), 2) AS total_amount#1591]
+      +- Filter atleastnnonnulls(7, transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6)
+         +- Relation [transaction_id#0,product_name#1,category#2,store_location#3,quantity_sold#4,unit_price#5,transaction_date#6] csv
+
+== Analyzed Logical Plan ==
+store_location: string, rev: double
+Aggregate [store_location#3], [store_location#3, sum(total_amount#1591) AS rev#3718]
++- Filter (category#2 = Electronics)
+   +- Project [transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6, round((cast(quantity_sold#4 as double) * unit_price#5), 2) AS total_amount#1591]
+      +- Filter atleastnnonnulls(7, transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6)
+         +- Relation [transaction_id#0,product_name#1,category#2,store_location#3,quantity_sold#4,unit_price#5,transaction_date#6] csv
+
+== Optimized Logical Plan ==
+Aggregate [store_location#3], [store_location#3, sum(total_amount#1591) AS rev#3718]
++- Project [store_location#3, round((cast(quantity_sold#4 as double) * unit_price#5), 2) AS total_amount#1591]
+   +- Filter ((atleastnnonnulls(7, transaction_id#0, product_name#1, Electronics, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6) AND isnotnull(category#2)) AND (atleastnnonnulls(7, transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6) AND (category#2 = Electronics)))
+      +- InMemoryRelation [transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+            +- FileScan csv [transaction_id#0,product_name#1,category#2,store_location#3,quantity_sold#4,unit_price#5,transaction_date#6] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/home/claude/proj/sales_data.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<transaction_id:string,product_name:string,category:string,store_location:string,quantity_s...
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[store_location#3], functions=[sum(total_amount#1591)], output=[store_location#3, rev#3718])
+   +- Exchange hashpartitioning(store_location#3, 8), ENSURE_REQUIREMENTS, [plan_id=1178]
+      +- HashAggregate(keys=[store_location#3], functions=[partial_sum(total_amount#1591)], output=[store_location#3, sum#3834])
+         +- Project [store_location#3, round((cast(quantity_sold#4 as double) * unit_price#5), 2) AS total_amount#1591]
+            +- Filter (((atleastnnonnulls(7, transaction_id#0, product_name#1, Electronics, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6) AND isnotnull(category#2)) AND atleastnnonnulls(7, transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6)) AND (category#2 = Electronics))
+               +- InMemoryTableScan [category#2, product_name#1, quantity_sold#4, store_location#3, transaction_date#6, transaction_id#0, unit_price#5], [atleastnnonnulls(7, transaction_id#0, product_name#1, Electronics, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6), isnotnull(category#2), atleastnnonnulls(7, transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6), (category#2 = Electronics)]
+                     +- InMemoryRelation [transaction_id#0, product_name#1, category#2, store_location#3, quantity_sold#4, unit_price#5, transaction_date#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+                           +- FileScan csv [transaction_id#0,product_name#1,category#2,store_location#3,quantity_sold#4,unit_price#5,transaction_date#6] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/home/claude/proj/sales_data.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<transaction_id:string,product_name:string,category:string,store_location:string,quantity_s...
+
+
+======== 7. Lazy evaluation demo ========
+Transformations defined in 0.085s -> no job has run yet
+Type: <class 'pyspark.sql.classic.dataframe.DataFrame'>
+Action count() = 5 executed in 0.678s -> job ran now
+
+Optimizer effect (predicate pushdown / column pruning):
+== Parsed Logical Plan ==
+'Aggregate ['category], ['category, unresolvedalias('sum(amt#3843))]
++- Project [transaction_id#3835, product_name#3836, category#3837, store_location#3838, quantity_sold#3839, unit_price#3840, transaction_date#3841, (cast(quantity_sold#3839 as double) * unit_price#3840) AS amt#3843]
+   +- Filter (quantity_sold#3839 > 5)
+      +- Relation [transaction_id#3835,product_name#3836,category#3837,store_location#3838,quantity_sold#3839,unit_price#3840,transaction_date#3841] csv
+
+== Analyzed Logical Plan ==
+category: string, sum(amt): double
+Aggregate [category#3837], [category#3837, sum(amt#3843) AS sum(amt)#3853]
++- Project [transaction_id#3835, product_name#3836, category#3837, store_location#3838, quantity_sold#3839, unit_price#3840, transaction_date#3841, (cast(quantity_sold#3839 as double) * unit_price#3840) AS amt#3843]
+   +- Filter (quantity_sold#3839 > 5)
+      +- Relation [transaction_id#3835,product_name#3836,category#3837,store_location#3838,quantity_sold#3839,unit_price#3840,transaction_date#3841] csv
+
+== Optimized Logical Plan ==
+Aggregate [category#3837], [category#3837, sum(amt#3843) AS sum(amt)#3853]
++- Project [category#3837, (cast(quantity_sold#3839 as double) * unit_price#3840) AS amt#3843]
+   +- Filter (isnotnull(quantity_sold#3839) AND (quantity_sold#3839 > 5))
+      +- Relation [transaction_id#3835,product_name#3836,category#3837,store_location#3838,quantity_sold#3839,unit_price#3840,transaction_date#3841] csv
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[category#3837], functions=[sum(amt#3843)], output=[category#3837, sum(amt)#3853])
+   +- Exchange hashpartitioning(category#3837, 8), ENSURE_REQUIREMENTS, [plan_id=1300]
+      +- HashAggregate(keys=[category#3837], functions=[partial_sum(amt#3843)], output=[category#3837, sum#3863])
+         +- Project [category#3837, (cast(quantity_sold#3839 as double) * unit_price#3840) AS amt#3843]
+            +- Filter (isnotnull(quantity_sold#3839) AND (quantity_sold#3839 > 5))
+               +- FileScan csv [category#3837,quantity_sold#3839,unit_price#3840] Batched: false, DataFilters: [isnotnull(quantity_sold#3839), (quantity_sold#3839 > 5)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/home/claude/proj/sales_data.csv], PartitionFilters: [], PushedFilters: [IsNotNull(quantity_sold), GreaterThan(quantity_sold,5)], ReadSchema: struct<category:string,quantity_sold:int,unit_price:double>
+

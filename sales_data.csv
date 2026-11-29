@@ -1,0 +1,2001 @@
+Transaction ID,Product Name,Category,Store Location,Quantity Sold,Unit Price,Transaction Date
+T00001,Laptop,Electronics,Mumbai,1,56328.53,2026-04-25
+T00002,Tablet,Electronics,Delhi,2,17256.49,2026-01-17
+T00003,Smartphone,Electronics,Kolkata,3,21411.85,2026-01-14
+T00004,Sneakers,Clothing,Pune,10,2721.72,2026-05-23
+T00005,Smartphone,Electronics,Mumbai,2,22435.91,2026-05-23
+T00006,Jacket,Clothing,Bengaluru,7,3360.77,2026-02-19
+T00007,Air Fryer,Home & Kitchen,Kolkata,3,6699.63,2026-08-24
+T00008,Smart Watch,Electronics,Kolkata,2,7663.04,2026-11-18
+T00009,Microwave Oven,Home & Kitchen,Pune,1,9694.34,2026-04-27
+T00010,Mixer Grinder,Home & Kitchen,Chennai,14,3313.7,2026-02-21
+T00011,Cookware Set,Home & Kitchen,Bengaluru,6,2432.56,2026-03-25
+T00012,Microwave Oven,Home & Kitchen,Kolkata,3,9661.67,2026-02-06
+T00013,Jeans,Clothing,Hyderabad,7,1739.41,2026-05-19
+T00014,Cricket Bat,Sports,Mumbai,14,2240.62,2026-01-29
+T00015,Headphones,Electronics,Kolkata,2,2475.29,2026-04-19
+T00016,Microwave Oven,Home & Kitchen,Chennai,2,9647.67,2026-11-26
+T00017,Jacket,Clothing,Kolkata,12,3373.87,2026-10-15
+T00018,Cookware Set,Home & Kitchen,Mumbai,7,2495.48,2026-07-05
+T00019,Sneakers,Clothing,Mumbai,1,2685.45,2026-02-26
+T00020,Sneakers,Clothing,Kolkata,7,2826.99,2026-07-15
+T00021,Tea Pack,Grocery,Hyderabad,9,341.3,2026-01-06
+T00022,Tablet,Electronics,Delhi,3,18451.58,2026-06-24
+T00023,Cookware Set,Home & Kitchen,Kolkata,1,2317.96,2026-05-15
+T00024,T-Shirt,Clothing,Kolkata,5,622.23,2026-11-24
+T00025,Cricket Bat,Sports,Kolkata,13,2123.62,2026-03-24
+T00026,Cricket Bat,Sports,Delhi,8,2221.77,2026-01-10
+T00027,Air Fryer,Home & Kitchen,Delhi,1,6330.64,2026-10-18
+T00028,Smart Watch,Electronics,Mumbai,3,8252.82,2026-03-06
+T00029,Tea Pack,Grocery,Chennai,9,338.28,2026-11-07
+T00030,Jeans,Clothing,Chennai,7,1838.33,2026-07-11
+T00031,Yoga Mat,Sports,Bengaluru,4,769.68,2026-02-02
+T00032,Tablet,Electronics,Delhi,3,18097.06,2026-04-23
+T00033,Laptop,Electronics,Delhi,1,53509.18,2026-06-19
+T00034,Cricket Bat,Sports,Kolkata,8,2151.26,2026-04-20
+T00035,Sneakers,Clothing,Mumbai,8,2728.04,2026-07-28
+T00036,Laptop,Electronics,Chennai,2,55874.41,2026-08-05
+T00037,Tea Pack,Grocery,Delhi,11,334.4,2026-11-27
+T00038,Smart Watch,Electronics,Mumbai,1,8182.57,2026-05-08
+T00039,Sneakers,Clothing,Chennai,3,2699.25,2026-05-23
+T00040,T-Shirt,Clothing,Delhi,14,596.59,2026-10-09
+T00041,Tablet,Electronics,Mumbai,1,18604.85,2026-05-02
+T00042,Olive Oil 1L,Grocery,Delhi,14,898.32,2026-07-25
+T00043,Sneakers,Clothing,Pune,7,2660.6,2026-05-16
+T00044,Olive Oil 1L,Grocery,Hyderabad,12,893.07,2026-10-12
+T00045,Basmati Rice 5kg,Grocery,Kolkata,4,629.84,2026-01-30
+T00046,Cricket Bat,Sports,Kolkata,1,2254.55,2026-01-26
+T00047,Tea Pack,Grocery,Delhi,9,364.68,2026-03-22
+T00048,Cricket Bat,Sports,Delhi,2,2277.3,2026-11-01
+T00049,Sneakers,Clothing,Mumbai,15,2693.57,2026-10-19
+T00050,Football,Sports,Hyderabad,2,1049.37,2026-08-03
+T00051,Football,Sports,Mumbai,15,1102.51,2026-05-14
+T00052,Microwave Oven,Home & Kitchen,Bengaluru,1,9277.33,2026-11-27
+T00053,Olive Oil 1L,Grocery,Delhi,15,938.61,2026-02-07
+T00054,Tea Pack,Grocery,Kolkata,2,367.45,2026-02-07
+T00055,Jacket,Clothing,Mumbai,6,3371.36,2026-02-05
+T00056,Air Fryer,Home & Kitchen,Kolkata,3,6277.54,2026-06-04
+T00057,Cricket Bat,Sports,Hyderabad,9,2236.93,2026-06-03
+T00058,Smartphone,Electronics,Mumbai,1,21481.83,2026-10-11
+T00059,Air Fryer,Home & Kitchen,Mumbai,3,6568.14,2026-06-25
+T00060,Cookware Set,Home & Kitchen,Delhi,15,2340.27,2026-01-27
+T00061,Olive Oil 1L,Grocery,Hyderabad,6,858.97,2026-03-08
+T00062,Microwave Oven,Home & Kitchen,Kolkata,3,9729.17,2026-08-07
+T00063,Laptop,Electronics,Kolkata,3,52663.84,2026-03-18
+T00064,Headphones,Electronics,Mumbai,3,2520.63,2026-08-09
+T00065,Headphones,Electronics,Bengaluru,15,2466.16,2026-01-21
+T00066,Jeans,Clothing,Pune,6,1830.05,2026-10-14
+T00067,Tea Pack,Grocery,Pune,15,358.73,2026-05-02
+T00068,Jeans,Clothing,Hyderabad,1,1868.65,2026-04-02
+T00069,Cookware Set,Home & Kitchen,Bengaluru,14,2472.54,2026-05-08
+T00070,T-Shirt,Clothing,Mumbai,1,592.95,2026-08-29
+T00071,Sneakers,Clothing,Mumbai,14,2757.9,2026-04-27
+T00072,Smartphone,Electronics,Pune,2,21776.63,2026-02-05
+T00073,Air Fryer,Home & Kitchen,Bengaluru,2,6591.96,2026-10-02
+T00074,Laptop,Electronics,Kolkata,2,57073.71,2026-04-02
+T00075,Mixer Grinder,Home & Kitchen,Hyderabad,7,3074.69,2026-06-26
+T00076,Cookware Set,Home & Kitchen,Chennai,9,2425.49,2026-03-01
+T00077,Cricket Bat,Sports,Delhi,12,2146.04,2026-08-12
+T00078,Football,Sports,Bengaluru,12,1120.55,2026-04-11
+T00079,Basmati Rice 5kg,Grocery,Kolkata,15,679.18,2026-06-19
+T00080,Mixer Grinder,Home & Kitchen,Bengaluru,5,3270.32,2026-09-17
+T00081,Olive Oil 1L,Grocery,Mumbai,5,891.22,2026-10-11
+T00082,Sneakers,Clothing,Kolkata,7,2846.18,2026-03-31
+T00083,Yoga Mat,Sports,Bengaluru,14,792.49,2026-01-01
+T00084,Microwave Oven,Home & Kitchen,Hyderabad,3,9433.39,2026-11-07
+T00085,Cookware Set,Home & Kitchen,Kolkata,11,2386.03,2026-04-20
+T00086,Tea Pack,Grocery,Kolkata,2,338.44,2026-05-26
+T00087,Yoga Mat,Sports,Hyderabad,13,767.47,2026-05-01
+T00088,Microwave Oven,Home & Kitchen,Delhi,1,9791.23,2026-01-13
+T00089,Sneakers,Clothing,Chennai,13,2831.16,2026-02-07
+T00090,Tea Pack,Grocery,Chennai,12,352.65,2026-07-16
+T00091,Basmati Rice 5kg,Grocery,Pune,12,627.09,2026-01-03
+T00092,Smart Watch,Electronics,Chennai,3,7775.07,2026-09-23
+T00093,Tablet,Electronics,Mumbai,1,17548.56,2026-08-22
+T00094,Tea Pack,Grocery,Bengaluru,9,351.09,2026-11-01
+T00095,Tea Pack,Grocery,Chennai,15,361.03,2026-09-16
+T00096,Yoga Mat,Sports,Chennai,12,831.78,2026-09-01
+T00097,Microwave Oven,Home & Kitchen,Chennai,2,9822.87,2026-09-24
+T00098,Jacket,Clothing,Mumbai,12,3478.96,2026-05-27
+T00099,Air Fryer,Home & Kitchen,Mumbai,3,6382.81,2026-02-11
+T00100,Jeans,Clothing,Delhi,3,1778.95,2026-04-20
+T00101,Olive Oil 1L,Grocery,Delhi,8,884.78,2026-08-01
+T00102,Sneakers,Clothing,Hyderabad,13,2769.05,2026-10-27
+T00103,Tablet,Electronics,Bengaluru,1,17784.69,2026-06-30
+T00104,Olive Oil 1L,Grocery,Pune,12,903.44,2026-10-07
+T00105,Cricket Bat,Sports,Chennai,5,2197.41,2026-08-12
+T00106,Smart Watch,Electronics,Hyderabad,3,7868.9,2026-07-27
+T00107,Sneakers,Clothing,Delhi,10,2917.47,2026-10-01
+T00108,Tea Pack,Grocery,Hyderabad,1,352.25,2026-02-12
+T00109,Basmati Rice 5kg,Grocery,Bengaluru,3,673.85,2026-01-26
+T00110,Olive Oil 1L,Grocery,Pune,6,874.05,2026-06-22
+T00111,Olive Oil 1L,Grocery,Bengaluru,14,922.68,2026-08-04
+T00112,Smart Watch,Electronics,Bengaluru,3,7615.51,2026-01-27
+T00113,T-Shirt,Clothing,Pune,11,616.87,2026-01-21
+T00114,Smartphone,Electronics,Mumbai,1,21338.59,2026-11-15
+T00115,Jeans,Clothing,Mumbai,2,1795.24,2026-10-16
+T00116,Tea Pack,Grocery,Kolkata,6,341.47,2026-03-27
+T00117,Football,Sports,Bengaluru,13,1124.02,2026-03-25
+T00118,Tablet,Electronics,Hyderabad,2,17146.22,2026-10-22
+T00119,Olive Oil 1L,Grocery,Kolkata,4,939.73,2026-02-08
+T00120,T-Shirt,Clothing,Pune,5,611.83,2026-11-04
+T00121,Tablet,Electronics,Chennai,2,18508.74,2026-09-30
+T00122,Mixer Grinder,Home & Kitchen,Pune,6,3201.91,2026-01-07
+T00123,Olive Oil 1L,Grocery,Pune,6,864.5,2026-11-22
+T00124,Tea Pack,Grocery,Hyderabad,3,337.85,2026-09-25
+T00125,Cookware Set,Home & Kitchen,Bengaluru,14,2391.57,2026-10-31
+T00126,Microwave Oven,Home & Kitchen,Chennai,1,9814.19,2026-05-23
+T00127,Sneakers,Clothing,Bengaluru,11,2819.56,2026-07-14
+T00128,Smart Watch,Electronics,Mumbai,1,8280.76,2026-09-07
+T00129,Air Fryer,Home & Kitchen,Kolkata,3,6396.22,2026-05-22
+T00130,Tablet,Electronics,Hyderabad,1,18806.51,2026-05-04
+T00131,Olive Oil 1L,Grocery,Hyderabad,4,904.97,2026-09-01
+T00132,Olive Oil 1L,Grocery,Mumbai,2,926.36,2026-05-31
+T00133,Tea Pack,Grocery,Bengaluru,11,341.02,2026-10-25
+T00134,Tea Pack,Grocery,Bengaluru,7,351.08,2026-10-09
+T00135,Cookware Set,Home & Kitchen,Delhi,5,2345.02,2026-04-29
+T00136,Jacket,Clothing,Mumbai,9,3366.84,2026-04-05
+T00137,Sneakers,Clothing,Kolkata,10,2737.42,2026-09-26
+T00138,Mixer Grinder,Home & Kitchen,Bengaluru,5,3306.44,2026-04-27
+T00139,Jacket,Clothing,Bengaluru,9,3329.95,2026-03-06
+T00140,Laptop,Electronics,Hyderabad,3,55293.47,2026-03-06
+T00141,Basmati Rice 5kg,Grocery,Chennai,10,674.23,2026-05-26
+T00142,Olive Oil 1L,Grocery,Pune,1,885.66,2026-05-10
+T00143,Basmati Rice 5kg,Grocery,Delhi,7,670.94,2026-09-09
+T00144,Football,Sports,Pune,3,1120.51,2026-03-18
+T00145,Yoga Mat,Sports,Kolkata,4,766.81,2026-03-02
+T00146,Tea Pack,Grocery,Pune,10,353.36,2026-04-26
+T00147,Yoga Mat,Sports,Pune,8,796.04,2026-06-02
+T00148,Yoga Mat,Sports,Kolkata,10,784.43,2026-01-31
+T00149,Smartphone,Electronics,Mumbai,2,22276.13,2026-02-11
+T00150,Jeans,Clothing,Chennai,3,1809.36,2026-01-02
+T00151,Tea Pack,Grocery,Mumbai,5,353.28,2026-01-17
+T00152,Air Fryer,Home & Kitchen,Hyderabad,2,6631.94,2026-02-06
+T00153,Jacket,Clothing,Hyderabad,11,3600.74,2026-10-29
+T00154,Sneakers,Clothing,Bengaluru,4,2692.14,2026-03-18
+T00155,T-Shirt,Clothing,Kolkata,13,573.58,2026-06-07
+T00156,Yoga Mat,Sports,Hyderabad,8,795.13,2026-06-05
+T00157,Olive Oil 1L,Grocery,Delhi,8,900.04,2026-08-13
+T00158,Cricket Bat,Sports,Kolkata,12,2285.67,2026-06-15
+T00159,Mixer Grinder,Home & Kitchen,Kolkata,11,3069.22,2026-10-22
+T00160,Headphones,Electronics,Chennai,13,2519.06,2026-03-31
+T00161,Football,Sports,Kolkata,5,1093.65,2026-04-03
+T00162,Tea Pack,Grocery,Bengaluru,2,361.0,2026-08-29
+T00163,Olive Oil 1L,Grocery,Bengaluru,2,883.9,2026-03-24
+T00164,Tea Pack,Grocery,Pune,11,349.84,2026-07-25
+T00165,Cricket Bat,Sports,Bengaluru,6,2190.06,2026-05-10
+T00166,Smart Watch,Electronics,Chennai,1,8291.93,2026-10-05
+T00167,Basmati Rice 5kg,Grocery,Pune,6,629.69,2026-11-15
+T00168,Tea Pack,Grocery,Bengaluru,1,347.97,2026-04-15
+T00169,Cricket Bat,Sports,Delhi,8,2294.09,2026-09-06
+T00170,Tablet,Electronics,Bengaluru,3,18538.76,2026-03-23
+T00171,Cricket Bat,Sports,Pune,2,2211.5,2026-04-26
+T00172,Smart Watch,Electronics,Chennai,3,8357.65,2026-03-20
+T00173,Air Fryer,Home & Kitchen,Mumbai,2,6445.07,2026-08-30
+T00174,Tea Pack,Grocery,Kolkata,4,337.56,2026-11-03
+T00175,T-Shirt,Clothing,Bengaluru,13,586.57,2026-08-01
+T00176,Yoga Mat,Sports,Pune,5,825.64,2026-06-02
+T00177,Football,Sports,Chennai,8,1154.88,2026-03-18
+T00178,Yoga Mat,Sports,Chennai,9,787.61,2026-10-06
+T00179,Olive Oil 1L,Grocery,Kolkata,12,933.26,2026-05-03
+T00180,Basmati Rice 5kg,Grocery,Bengaluru,7,673.14,2026-01-23
+T00181,Tea Pack,Grocery,Hyderabad,7,364.47,2026-07-17
+T00182,Sneakers,Clothing,Kolkata,3,2930.15,2026-09-15
+T00183,Mixer Grinder,Home & Kitchen,Kolkata,8,3319.74,2026-02-21
+T00184,Basmati Rice 5kg,Grocery,Delhi,7,664.46,2026-03-21
+T00185,Olive Oil 1L,Grocery,Hyderabad,12,885.47,2026-07-23
+T00186,Headphones,Electronics,Chennai,14,2588.09,2026-10-01
+T00187,Cookware Set,Home & Kitchen,Delhi,1,2489.37,2026-11-13
+T00188,Jacket,Clothing,Chennai,12,3674.1,2026-02-16
+T00189,Laptop,Electronics,Delhi,3,54690.23,2026-06-03
+T00190,Headphones,Electronics,Bengaluru,5,2574.04,2026-07-03
+T00191,Basmati Rice 5kg,Grocery,Hyderabad,7,633.37,2026-10-17
+T00192,Jeans,Clothing,Kolkata,10,1741.51,2026-07-15
+T00193,Sneakers,Clothing,Chennai,3,2915.59,2026-04-29
+T00194,Cookware Set,Home & Kitchen,Bengaluru,1,2341.28,2026-08-27
+T00195,Cricket Bat,Sports,Bengaluru,6,2106.25,2026-10-28
+T00196,Tea Pack,Grocery,Mumbai,14,341.25,2026-06-04
+T00197,Olive Oil 1L,Grocery,Bengaluru,7,864.6,2026-10-20
+T00198,Yoga Mat,Sports,Pune,5,839.42,2026-01-12
+T00199,Olive Oil 1L,Grocery,Kolkata,14,855.73,2026-01-26
+T00200,Olive Oil 1L,Grocery,Pune,4,924.82,2026-11-07
+T00201,Microwave Oven,Home & Kitchen,Hyderabad,3,9629.79,2026-05-09
+T00202,T-Shirt,Clothing,Bengaluru,11,624.2,2026-01-21
+T00203,Basmati Rice 5kg,Grocery,Delhi,12,655.17,2026-03-09
+T00204,Air Fryer,Home & Kitchen,Mumbai,1,6660.86,2026-04-13
+T00205,Yoga Mat,Sports,Pune,15,802.47,2026-05-20
+T00206,Jacket,Clothing,Hyderabad,8,3644.92,2026-06-01
+T00207,Mixer Grinder,Home & Kitchen,Pune,2,3189.87,2026-03-14
+T00208,Sneakers,Clothing,Bengaluru,13,2930.84,2026-10-13
+T00209,Smart Watch,Electronics,Chennai,3,7611.13,2026-03-05
+T00210,Air Fryer,Home & Kitchen,Delhi,3,6554.96,2026-07-10
+T00211,Sneakers,Clothing,Bengaluru,15,2667.01,2026-10-15
+T00212,Cricket Bat,Sports,Hyderabad,11,2232.48,2026-08-26
+T00213,Cookware Set,Home & Kitchen,Bengaluru,1,2308.0,2026-01-20
+T00214,Basmati Rice 5kg,Grocery,Mumbai,15,623.82,2026-10-03
+T00215,Olive Oil 1L,Grocery,Chennai,12,888.39,2026-10-04
+T00216,Football,Sports,Hyderabad,15,1124.93,2026-08-01
+T00217,Smart Watch,Electronics,Hyderabad,2,8092.52,2026-01-17
+T00218,Microwave Oven,Home & Kitchen,Delhi,1,9446.21,2026-07-05
+T00219,Air Fryer,Home & Kitchen,Delhi,2,6214.36,2026-04-08
+T00220,Basmati Rice 5kg,Grocery,Kolkata,11,660.58,2026-11-24
+T00221,Laptop,Electronics,Pune,1,56577.37,2026-03-06
+T00222,Cricket Bat,Sports,Mumbai,13,2105.09,2026-10-11
+T00223,Cricket Bat,Sports,Pune,4,2268.87,2026-06-18
+T00224,T-Shirt,Clothing,Kolkata,3,586.64,2026-03-08
+T00225,Microwave Oven,Home & Kitchen,Delhi,1,9129.43,2026-03-09
+T00226,Microwave Oven,Home & Kitchen,Bengaluru,1,9584.41,2026-03-31
+T00227,Smartphone,Electronics,Hyderabad,3,22531.78,2026-02-28
+T00228,Smart Watch,Electronics,Kolkata,2,7958.62,2026-09-20
+T00229,Smart Watch,Electronics,Hyderabad,3,8003.07,2026-01-23
+T00230,Yoga Mat,Sports,Chennai,1,796.64,2026-02-01
+T00231,Olive Oil 1L,Grocery,Delhi,8,916.75,2026-08-16
+T00232,Headphones,Electronics,Bengaluru,2,2527.07,2026-03-06
+T00233,Football,Sports,Chennai,12,1109.39,2026-06-16
+T00234,Football,Sports,Chennai,9,1077.44,2026-11-06
+T00235,Laptop,Electronics,Hyderabad,3,56940.36,2026-10-10
+T00236,Sneakers,Clothing,Bengaluru,4,2786.44,2026-07-31
+T00237,Olive Oil 1L,Grocery,Chennai,2,892.44,2026-06-10
+T00238,Air Fryer,Home & Kitchen,Delhi,1,6418.3,2026-08-31
+T00239,Laptop,Electronics,Pune,1,52762.77,2026-07-10
+T00240,T-Shirt,Clothing,Bengaluru,9,605.19,2026-10-15
+T00241,Smart Watch,Electronics,Pune,3,7882.88,2026-08-05
+T00242,Headphones,Electronics,Kolkata,6,2525.1,2026-02-23
+T00243,Cricket Bat,Sports,Pune,8,2124.04,2026-04-25
+T00244,Headphones,Electronics,Pune,6,2586.34,2026-02-28
+T00245,Microwave Oven,Home & Kitchen,Kolkata,3,9791.86,2026-11-15
+T00246,Cricket Bat,Sports,Delhi,11,2223.98,2026-05-17
+T00247,Jacket,Clothing,Bengaluru,5,3570.94,2026-06-23
+T00248,Smartphone,Electronics,Delhi,3,22813.7,2026-07-25
+T00249,T-Shirt,Clothing,Chennai,9,575.51,2026-04-21
+T00250,Olive Oil 1L,Grocery,Hyderabad,6,885.68,2026-06-09
+T00251,Mixer Grinder,Home & Kitchen,Pune,3,3322.67,2026-03-22
+T00252,Cricket Bat,Sports,Hyderabad,5,2238.27,2026-08-15
+T00253,Olive Oil 1L,Grocery,Mumbai,7,909.64,2026-05-20
+T00254,Cricket Bat,Sports,Hyderabad,2,2165.94,2026-05-26
+T00255,Yoga Mat,Sports,Mumbai,5,802.15,2026-01-24
+T00256,Tea Pack,Grocery,Mumbai,4,334.42,2026-06-04
+T00257,Jacket,Clothing,Chennai,2,3426.31,2026-01-04
+T00258,Basmati Rice 5kg,Grocery,Kolkata,9,625.9,2026-04-28
+T00259,Football,Sports,Pune,2,1133.68,2026-07-23
+T00260,Smart Watch,Electronics,Kolkata,1,7614.99,2026-06-10
+T00261,Tea Pack,Grocery,Bengaluru,11,346.65,2026-08-02
+T00262,Smart Watch,Electronics,Pune,2,7616.69,2026-03-29
+T00263,Yoga Mat,Sports,Delhi,15,826.56,2026-07-05
+T00264,Basmati Rice 5kg,Grocery,Kolkata,10,633.32,2026-07-25
+T00265,Smart Watch,Electronics,Mumbai,,8296.42,2026-06-23
+T00266,Microwave Oven,Home & Kitchen,Kolkata,3,9097.56,2026-02-28
+T00267,Cricket Bat,Sports,Hyderabad,6,2289.3,2026-06-29
+T00268,Jeans,Clothing,Mumbai,5,1728.5,2026-04-12
+T00269,Cricket Bat,Sports,Mumbai,11,2257.25,2026-02-08
+T00270,Olive Oil 1L,Grocery,Chennai,13,922.9,2026-10-24
+T00271,Football,Sports,Pune,10,1114.88,2026-06-15
+T00272,Microwave Oven,Home & Kitchen,Hyderabad,2,9442.77,2026-08-15
+T00273,Air Fryer,Home & Kitchen,Delhi,2,6559.42,2026-09-17
+T00274,Cookware Set,Home & Kitchen,Pune,1,2388.46,2026-07-08
+T00275,Mixer Grinder,Home & Kitchen,Kolkata,14,3246.29,2026-02-16
+T00276,Football,Sports,Pune,10,1087.29,2026-10-11
+T00277,Smart Watch,Electronics,Bengaluru,3,8327.24,2026-04-07
+T00278,Yoga Mat,Sports,Delhi,1,800.11,2026-08-19
+T00279,Mixer Grinder,Home & Kitchen,Mumbai,3,3201.46,2026-01-21
+T00280,Olive Oil 1L,Grocery,Bengaluru,10,902.17,2026-03-23
+T00281,Air Fryer,Home & Kitchen,Delhi,2,6426.82,2026-11-03
+T00282,Mixer Grinder,Home & Kitchen,Bengaluru,9,3145.5,2026-07-17
+T00283,Microwave Oven,Home & Kitchen,Bengaluru,3,9341.69,2026-03-14
+T00284,Cookware Set,Home & Kitchen,Bengaluru,12,2310.95,2026-02-13
+T00285,Yoga Mat,Sports,Hyderabad,6,811.48,2026-03-07
+T00286,Cricket Bat,Sports,Bengaluru,7,2232.13,2026-09-18
+T00287,Headphones,Electronics,Pune,4,2452.22,2026-06-24
+T00288,Basmati Rice 5kg,Grocery,Delhi,3,632.23,2026-03-21
+T00289,Mixer Grinder,Home & Kitchen,Delhi,9,3202.46,2026-09-27
+T00290,Microwave Oven,Home & Kitchen,Mumbai,1,9592.38,2026-03-25
+T00291,Cricket Bat,Sports,Bengaluru,1,2248.66,2026-07-30
+T00292,Sneakers,Clothing,Mumbai,13,2830.97,2026-08-18
+T00293,Cricket Bat,Sports,Pune,13,2158.08,2026-08-29
+T00294,Jacket,Clothing,Chennai,10,3562.41,2026-08-14
+T00295,Cookware Set,Home & Kitchen,Pune,7,2400.7,2026-03-24
+T00296,Jeans,Clothing,Chennai,1,1867.14,2026-11-25
+T00297,Mixer Grinder,Home & Kitchen,Bengaluru,9,3267.65,2026-03-05
+T00298,Smartphone,Electronics,Pune,3,21500.14,2026-03-17
+T00299,Basmati Rice 5kg,Grocery,Bengaluru,4,679.02,2026-08-19
+T00300,Smart Watch,Electronics,Mumbai,3,7642.61,2026-07-11
+T00301,Basmati Rice 5kg,Grocery,Delhi,1,641.87,2026-06-13
+T00302,Microwave Oven,Home & Kitchen,Hyderabad,2,9155.72,2026-08-30
+T00303,Sneakers,Clothing,Delhi,1,2785.61,2026-02-10
+T00304,Microwave Oven,Home & Kitchen,Kolkata,3,9818.21,2026-11-08
+T00305,Basmati Rice 5kg,Grocery,Delhi,4,667.95,2026-06-04
+T00306,Smartphone,Electronics,Delhi,3,21823.62,2026-08-23
+T00307,Smart Watch,Electronics,Kolkata,1,8077.39,2026-11-20
+T00308,Cricket Bat,Sports,Delhi,5,2248.08,2026-08-08
+T00309,Yoga Mat,Sports,Hyderabad,7,779.25,2026-04-06
+T00310,Tablet,Electronics,Kolkata,1,18854.38,2026-09-27
+T00311,Football,Sports,Delhi,7,1105.96,2026-08-29
+T00312,Olive Oil 1L,Grocery,Pune,1,877.83,2026-07-02
+T00313,Headphones,Electronics,Delhi,11,2435.28,2026-11-18
+T00314,Football,Sports,Bengaluru,3,1128.23,2026-01-23
+T00315,Yoga Mat,Sports,Hyderabad,3,825.08,2026-08-26
+T00316,Tea Pack,Grocery,Hyderabad,3,338.88,2026-02-02
+T00317,Basmati Rice 5kg,Grocery,Delhi,1,636.57,2026-04-13
+T00318,Air Fryer,Home & Kitchen,Bengaluru,3,6510.0,2026-08-31
+T00319,Smartphone,Electronics,Bengaluru,1,21529.44,2026-06-19
+T00320,Headphones,Electronics,Chennai,7,2484.24,2026-08-14
+T00321,Microwave Oven,Home & Kitchen,Pune,2,9496.39,2026-07-08
+T00322,Yoga Mat,Sports,Delhi,12,824.09,2026-08-06
+T00323,Tea Pack,Grocery,Bengaluru,3,367.33,2026-10-07
+T00324,Mixer Grinder,Home & Kitchen,Bengaluru,11,3065.62,2026-06-01
+T00325,Tea Pack,Grocery,Bengaluru,3,357.62,2026-08-16
+T00326,Basmati Rice 5kg,Grocery,Kolkata,15,664.74,2026-06-30
+T00327,Olive Oil 1L,Grocery,Delhi,13,912.55,2026-01-30
+T00328,Olive Oil 1L,Grocery,Delhi,12,901.18,2026-03-23
+T00329,Sneakers,Clothing,Pune,2,2669.74,2026-05-01
+T00330,Air Fryer,Home & Kitchen,Kolkata,3,6423.86,2026-01-17
+T00331,Sneakers,Clothing,Pune,6,2925.67,2026-08-16
+T00332,Tablet,Electronics,Bengaluru,2,17347.85,2026-07-23
+T00333,Microwave Oven,Home & Kitchen,Chennai,1,9937.49,2026-04-06
+T00334,Yoga Mat,Sports,Pune,2,833.08,2026-05-15
+T00335,Cookware Set,Home & Kitchen,Hyderabad,10,2331.5,2026-05-27
+T00336,Basmati Rice 5kg,Grocery,Chennai,14,625.47,2026-02-07
+T00337,Sneakers,Clothing,Hyderabad,13,2939.23,2026-06-13
+T00338,Mixer Grinder,Home & Kitchen,Pune,5,3216.0,2026-06-03
+T00339,Jeans,Clothing,Delhi,9,1852.87,2026-04-25
+T00340,Jeans,Clothing,Bengaluru,8,1752.61,2026-01-14
+T00341,Football,Sports,Mumbai,13,1085.58,2026-10-10
+T00342,Cricket Bat,Sports,Kolkata,7,2104.46,2026-09-03
+T00343,Olive Oil 1L,Grocery,Bengaluru,2,929.1,2026-03-06
+T00344,Smart Watch,Electronics,Mumbai,3,7972.67,2026-06-26
+T00345,Football,Sports,Chennai,13,1109.66,2026-03-08
+T00346,Cricket Bat,Sports,Bengaluru,9,2272.91,2026-03-20
+T00347,Jeans,Clothing,Bengaluru,12,1768.08,2026-04-26
+T00348,Yoga Mat,Sports,Hyderabad,5,827.67,2026-04-11
+T00349,Yoga Mat,Sports,Kolkata,5,770.01,2026-11-11
+T00350,Tablet,Electronics,Mumbai,3,18253.78,2026-10-25
+T00351,Jacket,Clothing,Pune,10,3619.89,2026-01-22
+T00352,Laptop,Electronics,Bengaluru,3,52500.04,2026-10-23
+T00353,Sneakers,Clothing,Hyderabad,1,2833.07,2026-09-12
+T00354,Yoga Mat,Sports,Mumbai,5,811.35,2026-09-05
+T00355,Olive Oil 1L,Grocery,Mumbai,12,895.82,2026-01-31
+T00356,Olive Oil 1L,Grocery,Kolkata,4,898.58,2026-06-24
+T00357,Jacket,Clothing,Chennai,6,3626.52,2026-06-26
+T00358,Jacket,Clothing,Mumbai,2,3505.24,2026-06-13
+T00359,Basmati Rice 5kg,Grocery,Delhi,4,634.89,2026-03-14
+T00360,Headphones,Electronics,Chennai,14,2611.35,2026-11-12
+T00361,Jeans,Clothing,Hyderabad,15,1856.43,2026-10-23
+T00362,Microwave Oven,Home & Kitchen,Chennai,2,9749.97,2026-09-21
+T00363,Olive Oil 1L,Grocery,Kolkata,2,899.76,2026-07-21
+T00364,Basmati Rice 5kg,Grocery,Delhi,6,631.48,2026-01-25
+T00365,Cookware Set,Home & Kitchen,Bengaluru,14,2423.4,2026-08-29
+T00366,Cricket Bat,Sports,Bengaluru,7,2276.38,2026-03-10
+T00367,Cookware Set,Home & Kitchen,Kolkata,7,2367.82,2026-01-27
+T00368,Cricket Bat,Sports,Chennai,5,2169.76,2026-02-07
+T00369,Yoga Mat,Sports,Hyderabad,5,821.15,2026-11-16
+T00370,Cricket Bat,Sports,Bengaluru,2,2118.31,2026-07-21
+T00371,Air Fryer,Home & Kitchen,Kolkata,1,6665.73,2026-11-05
+T00372,Tea Pack,Grocery,Hyderabad,1,333.91,2026-03-12
+T00373,Cookware Set,Home & Kitchen,Kolkata,3,2404.64,2026-11-07
+T00374,Jacket,Clothing,Chennai,6,3650.98,2026-03-25
+T00375,Football,Sports,Kolkata,10,1137.69,2026-06-22
+T00376,Football,Sports,Chennai,10,1098.88,2026-06-03
+T00377,Headphones,Electronics,Kolkata,2,2457.81,2026-08-02
+T00378,Mixer Grinder,Home & Kitchen,Kolkata,5,3231.01,2026-10-24
+T00379,T-Shirt,Clothing,Hyderabad,3,605.01,2026-09-26
+T00380,Yoga Mat,Sports,Delhi,11,771.82,2026-05-05
+T00381,Football,Sports,Bengaluru,1,1057.09,2026-08-14
+T00382,Basmati Rice 5kg,Grocery,Kolkata,4,644.34,2026-07-30
+T00383,Yoga Mat,Sports,Hyderabad,12,829.83,2026-02-01
+T00384,Jeans,Clothing,Kolkata,11,1810.96,2026-09-02
+T00385,Olive Oil 1L,Grocery,Bengaluru,8,941.1,2026-09-30
+T00386,Yoga Mat,Sports,Pune,14,814.07,2026-11-26
+T00387,Cookware Set,Home & Kitchen,Kolkata,4,2326.14,2026-05-23
+T00388,Microwave Oven,Home & Kitchen,Hyderabad,2,9919.41,2026-05-28
+T00389,Sneakers,Clothing,Pune,6,2748.77,2026-10-14
+T00390,Air Fryer,Home & Kitchen,Chennai,3,6254.22,2026-10-06
+T00391,Olive Oil 1L,Grocery,Bengaluru,13,940.91,2026-03-16
+T00392,Headphones,Electronics,Chennai,2,2613.83,2026-06-27
+T00393,Cookware Set,Home & Kitchen,Bengaluru,14,2331.36,2026-10-03
+T00394,Football,Sports,Hyderabad,2,1074.88,2026-11-12
+T00395,Cricket Bat,Sports,Mumbai,11,2143.34,2026-09-29
+T00396,T-Shirt,Clothing,Delhi,6,576.01,2026-08-30
+T00397,T-Shirt,Clothing,Chennai,15,627.87,2026-03-22
+T00398,Olive Oil 1L,Grocery,Bengaluru,13,913.55,2026-05-28
+T00399,Mixer Grinder,Home & Kitchen,Mumbai,2,3330.54,2026-10-21
+T00400,Football,Sports,Mumbai,15,1124.54,2026-01-20
+T00401,Basmati Rice 5kg,Grocery,Pune,1,678.2,2026-07-23
+T00402,Basmati Rice 5kg,Grocery,Delhi,14,678.38,2026-05-29
+T00403,Headphones,Electronics,Bengaluru,2,2516.99,2026-06-21
+T00404,Tea Pack,Grocery,Pune,8,351.52,2026-03-10
+T00405,Yoga Mat,Sports,Bengaluru,13,781.83,2026-02-27
+T00406,Sneakers,Clothing,Delhi,12,2841.52,2026-04-06
+T00407,Air Fryer,Home & Kitchen,Kolkata,1,6544.06,2026-03-31
+T00408,Olive Oil 1L,Grocery,Hyderabad,2,901.38,2026-07-25
+T00409,Smartphone,Electronics,Mumbai,2,23059.71,2026-06-15
+T00410,Headphones,Electronics,Bengaluru,8,2470.89,2026-05-17
+T00411,Mixer Grinder,Home & Kitchen,Delhi,6,3123.7,2026-05-01
+T00412,Smart Watch,Electronics,Hyderabad,2,7845.45,2026-09-15
+T00413,Mixer Grinder,Home & Kitchen,Kolkata,5,3244.39,2026-07-08
+T00414,Jeans,Clothing,Chennai,8,1882.32,2026-03-20
+T00415,Yoga Mat,Sports,Pune,9,793.27,2026-08-30
+T00416,Football,Sports,Hyderabad,13,1135.82,2026-05-07
+T00417,Cricket Bat,Sports,Delhi,9,2205.61,2026-07-05
+T00418,Cricket Bat,Sports,Mumbai,9,2103.59,2026-09-16
+T00419,Football,Sports,Chennai,6,1061.48,2026-09-24
+T00420,Smartphone,Electronics,Kolkata,2,22477.22,2026-02-16
+T00421,Basmati Rice 5kg,Grocery,Chennai,9,646.97,2026-08-01
+T00422,Cricket Bat,Sports,Hyderabad,11,2212.94,2026-06-07
+T00423,Smart Watch,Electronics,Kolkata,1,7803.57,2026-04-22
+T00424,Laptop,Electronics,Kolkata,3,54580.34,2026-02-02
+T00425,Laptop,Electronics,Bengaluru,2,57673.75,2026-01-17
+T00426,Basmati Rice 5kg,Grocery,Hyderabad,13,667.48,2026-11-25
+T00427,Olive Oil 1L,Grocery,Pune,7,944.36,2026-08-18
+T00428,Olive Oil 1L,Grocery,Mumbai,11,862.22,2026-10-04
+T00429,Mixer Grinder,Home & Kitchen,Kolkata,9,3097.11,2026-07-21
+T00430,Jeans,Clothing,Bengaluru,13,1860.27,2026-01-12
+T00431,Tea Pack,Grocery,Chennai,7,357.67,2026-09-30
+T00432,Jeans,Clothing,Mumbai,3,1792.91,2026-05-22
+T00433,Laptop,Electronics,Pune,2,56702.13,2026-11-11
+T00434,Smartphone,Electronics,Delhi,1,21353.38,2026-11-01
+T00435,Tea Pack,Grocery,Mumbai,14,356.02,2026-01-25
+T00436,Smart Watch,Electronics,Pune,3,7951.17,2026-04-22
+T00437,Smartphone,Electronics,Pune,2,22008.57,2026-04-30
+T00438,Yoga Mat,Sports,Mumbai,13,806.2,2026-06-14
+T00439,Microwave Oven,Home & Kitchen,Chennai,3,9961.41,2026-04-24
+T00440,Air Fryer,Home & Kitchen,Hyderabad,3,6214.62,2026-03-31
+T00441,Tea Pack,Grocery,Hyderabad,6,349.85,2026-11-26
+T00442,Tea Pack,Grocery,Mumbai,7,343.66,2026-07-29
+T00443,Cookware Set,Home & Kitchen,Mumbai,9,2324.13,2026-08-31
+T00444,Jacket,Clothing,Delhi,3,3625.14,2026-08-26
+T00445,Yoga Mat,Sports,Mumbai,9,837.42,2026-09-29
+T00446,Basmati Rice 5kg,Grocery,Chennai,6,634.07,2026-02-10
+T00447,Mixer Grinder,Home & Kitchen,Delhi,14,3211.4,2026-04-08
+T00448,Cookware Set,Home & Kitchen,Pune,10,2441.68,2026-01-21
+T00449,Smartphone,Electronics,Mumbai,3,22670.23,2026-10-14
+T00450,Basmati Rice 5kg,Grocery,Delhi,6,674.02,2026-06-05
+T00451,Jeans,Clothing,Mumbai,2,1883.17,2026-09-03
+T00452,Football,Sports,Kolkata,15,1067.5,2026-05-03
+T00453,Air Fryer,Home & Kitchen,Bengaluru,3,6422.43,2026-07-03
+T00454,Air Fryer,Home & Kitchen,Delhi,2,6508.33,2026-08-27
+T00455,Olive Oil 1L,Grocery,Chennai,6,937.29,2026-06-10
+T00456,Tablet,Electronics,Delhi,3,18655.35,2026-03-16
+T00457,Cookware Set,Home & Kitchen,Mumbai,4,2350.85,2026-06-18
+T00458,Tea Pack,Grocery,Hyderabad,8,361.67,2026-10-09
+T00459,Air Fryer,Home & Kitchen,Hyderabad,2,6671.18,2026-11-25
+T00460,Olive Oil 1L,Grocery,Mumbai,13,870.14,2026-06-30
+T00461,Sneakers,Clothing,Hyderabad,15,2711.53,2026-10-05
+T00462,Tablet,Electronics,Pune,1,17160.88,2026-01-25
+T00463,Smart Watch,Electronics,Delhi,3,7709.99,2026-04-29
+T00464,T-Shirt,Clothing,Delhi,8,583.12,2026-07-11
+T00465,Football,Sports,Hyderabad,10,1118.34,2026-09-05
+T00466,Basmati Rice 5kg,Grocery,Delhi,9,617.93,2026-07-30
+T00467,Tablet,Electronics,Delhi,3,18399.95,2026-05-27
+T00468,Football,Sports,Delhi,13,1119.14,2026-04-02
+T00469,Tablet,Electronics,Kolkata,1,17368.02,2026-11-14
+T00470,Air Fryer,Home & Kitchen,Bengaluru,2,6348.76,2026-02-10
+T00471,Olive Oil 1L,Grocery,Bengaluru,12,905.85,2026-04-26
+T00472,Laptop,Electronics,Kolkata,2,52764.25,2026-07-13
+T00473,Basmati Rice 5kg,Grocery,Delhi,12,658.89,2026-03-29
+T00474,Olive Oil 1L,Grocery,Pune,6,913.04,2026-10-17
+T00475,Tablet,Electronics,Pune,1,18754.47,2026-04-19
+T00476,Yoga Mat,Sports,Hyderabad,15,781.69,2026-02-08
+T00477,Mixer Grinder,Home & Kitchen,Delhi,14,3097.39,2026-06-11
+T00478,Jeans,Clothing,Delhi,12,1845.41,2026-07-23
+T00479,Microwave Oven,Home & Kitchen,Hyderabad,3,9560.76,2026-07-19
+T00480,Yoga Mat,Sports,Pune,12,790.71,2026-03-13
+T00481,Tablet,Electronics,Delhi,2,18441.82,2026-01-28
+T00482,Basmati Rice 5kg,Grocery,Pune,6,672.01,2026-11-06
+T00483,Football,Sports,Delhi,13,1088.64,2026-06-17
+T00484,Cookware Set,Home & Kitchen,Chennai,6,2397.74,2026-10-11
+T00485,Basmati Rice 5kg,Grocery,Delhi,11,661.68,2026-07-14
+T00486,Yoga Mat,Sports,Delhi,12,823.84,2026-02-07
+T00487,Microwave Oven,Home & Kitchen,Hyderabad,3,9386.0,2026-03-20
+T00488,Olive Oil 1L,Grocery,Bengaluru,2,887.46,2026-01-03
+T00489,Olive Oil 1L,Grocery,Delhi,2,923.52,2026-03-09
+T00490,Sneakers,Clothing,Chennai,9,2785.68,2026-09-20
+T00491,Laptop,Electronics,Kolkata,3,52742.9,2026-02-17
+T00492,Yoga Mat,Sports,Chennai,1,829.1,2026-05-30
+T00493,Basmati Rice 5kg,Grocery,Kolkata,9,664.61,2026-05-05
+T00494,Cricket Bat,Sports,Bengaluru,3,2240.77,2026-03-13
+T00495,Air Fryer,Home & Kitchen,Chennai,1,6495.53,2026-03-27
+T00496,Cookware Set,Home & Kitchen,Bengaluru,13,2351.94,2026-02-09
+T00497,Microwave Oven,Home & Kitchen,Kolkata,2,9709.85,2026-11-01
+T00498,Sneakers,Clothing,Chennai,5,2689.95,2026-01-04
+T00499,Cookware Set,Home & Kitchen,Bengaluru,6,2472.98,2026-08-14
+T00500,Tea Pack,Grocery,Bengaluru,3,366.6,2026-06-03
+T00501,Football,Sports,Chennai,6,1067.09,2026-04-01
+T00502,Air Fryer,Home & Kitchen,Kolkata,3,6652.67,2026-09-09
+T00503,Jacket,Clothing,Bengaluru,14,3456.62,2026-07-21
+T00504,Tablet,Electronics,Hyderabad,3,17459.64,2026-04-03
+T00505,Cricket Bat,Sports,Chennai,8,2299.66,2026-04-18
+T00506,Mixer Grinder,Home & Kitchen,Hyderabad,13,3302.07,2026-07-29
+T00507,Basmati Rice 5kg,Grocery,Hyderabad,4,658.67,2026-05-10
+T00508,Sneakers,Clothing,Kolkata,2,2880.94,2026-08-18
+T00509,Tea Pack,Grocery,Kolkata,9,346.53,2026-08-03
+T00510,Headphones,Electronics,Kolkata,13,2550.41,2026-10-02
+T00511,Laptop,Electronics,Mumbai,3,56479.25,2026-07-01
+T00512,Cricket Bat,Sports,Pune,11,2213.91,2026-07-24
+T00513,Cookware Set,Home & Kitchen,Mumbai,2,2305.43,2026-05-13
+T00514,Football,Sports,Mumbai,10,1102.07,2026-10-22
+T00515,Olive Oil 1L,Grocery,Hyderabad,13,890.2,2026-10-29
+T00516,Cricket Bat,Sports,Delhi,1,2165.89,2026-09-05
+T00517,Cookware Set,Home & Kitchen,Pune,2,2500.93,2026-03-01
+T00518,Jacket,Clothing,Kolkata,8,3434.16,2026-04-16
+T00519,Olive Oil 1L,Grocery,Bengaluru,8,897.85,2026-08-20
+T00520,Headphones,Electronics,Delhi,12,2386.17,2026-02-28
+T00521,Mixer Grinder,Home & Kitchen,Kolkata,3,3256.68,2026-05-05
+T00522,Jeans,Clothing,Mumbai,7,1769.58,2026-08-25
+T00523,Tea Pack,Grocery,Chennai,11,338.96,2026-08-10
+T00524,Tablet,Electronics,Chennai,2,18689.58,2026-10-31
+T00525,Basmati Rice 5kg,Grocery,Pune,4,663.31,2026-05-23
+T00526,Tablet,Electronics,Bengaluru,3,17283.15,2026-04-06
+T00527,Microwave Oven,Home & Kitchen,Kolkata,2,9459.67,2026-09-08
+T00528,Cookware Set,Home & Kitchen,Bengaluru,10,2426.71,2026-02-28
+T00529,Cookware Set,Home & Kitchen,Kolkata,14,2428.17,2026-06-02
+T00530,Cricket Bat,Sports,Mumbai,6,2237.86,2026-03-02
+T00531,Mixer Grinder,Home & Kitchen,Kolkata,12,3098.57,2026-03-14
+T00532,Olive Oil 1L,Grocery,Chennai,10,908.68,2026-07-16
+T00533,Sneakers,Clothing,Mumbai,12,2837.94,2026-11-27
+T00534,Cricket Bat,Sports,Bengaluru,3,2197.72,2026-04-06
+T00535,Tea Pack,Grocery,Chennai,6,334.38,2026-01-05
+T00536,Jeans,Clothing,Hyderabad,9,1856.74,2026-09-16
+T00537,Olive Oil 1L,Grocery,Chennai,7,916.62,2026-08-16
+T00538,T-Shirt,Clothing,Bengaluru,13,603.92,2026-04-23
+T00539,Headphones,Electronics,Pune,5,2431.21,2026-03-28
+T00540,Tea Pack,Grocery,Kolkata,13,358.49,2026-09-11
+T00541,Cricket Bat,Sports,Pune,5,2216.0,2026-10-06
+T00542,Mixer Grinder,Home & Kitchen,Mumbai,8,3283.2,2026-10-07
+T00543,Basmati Rice 5kg,Grocery,Bengaluru,11,665.34,2026-05-07
+T00544,Smart Watch,Electronics,Pune,1,7810.25,2026-08-13
+T00545,Smartphone,Electronics,Hyderabad,3,21361.73,2026-10-29
+T00546,Cookware Set,Home & Kitchen,Pune,3,2319.84,2026-04-16
+T00547,T-Shirt,Clothing,Kolkata,9,604.2,2026-05-24
+T00548,Cricket Bat,Sports,Bengaluru,12,2161.2,2026-05-30
+T00549,Yoga Mat,Sports,Mumbai,9,836.19,2026-02-18
+T00550,Basmati Rice 5kg,Grocery,Hyderabad,14,682.01,2026-03-06
+T00551,Jeans,Clothing,Pune,6,1736.32,2026-05-07
+T00552,Olive Oil 1L,Grocery,Hyderabad,11,867.8,2026-05-18
+T00553,Olive Oil 1L,Grocery,Chennai,11,895.68,2026-02-17
+T00554,Football,Sports,Chennai,15,1075.6,2026-07-08
+T00555,Olive Oil 1L,Grocery,Hyderabad,14,907.38,2026-02-17
+T00556,Tea Pack,Grocery,Pune,6,355.75,2026-02-02
+T00557,Yoga Mat,Sports,Chennai,7,777.43,2026-04-19
+T00558,Air Fryer,Home & Kitchen,Kolkata,2,6713.42,2026-10-08
+T00559,Sneakers,Clothing,Delhi,15,2880.73,2026-01-25
+T00560,Smart Watch,Electronics,Chennai,1,7613.03,2026-08-14
+T00561,Smart Watch,Electronics,Hyderabad,3,7761.85,2026-03-09
+T00562,Microwave Oven,Home & Kitchen,Hyderabad,2,9855.7,2026-02-17
+T00563,Air Fryer,Home & Kitchen,Delhi,3,6228.57,2026-03-26
+T00564,Tea Pack,Grocery,Chennai,12,343.19,2026-04-30
+T00565,Laptop,Electronics,Mumbai,2,52255.97,2026-02-09
+T00566,Cricket Bat,Sports,Delhi,8,2204.28,2026-01-05
+T00567,Mixer Grinder,Home & Kitchen,Chennai,7,3356.21,2026-03-09
+T00568,Smartphone,Electronics,Delhi,3,21742.75,2026-02-22
+T00569,Air Fryer,Home & Kitchen,Pune,1,6747.64,2026-07-15
+T00570,Jeans,Clothing,Kolkata,10,1722.31,2026-01-05
+T00571,Sneakers,Clothing,Hyderabad,4,2758.33,2026-11-18
+T00572,Sneakers,Clothing,Delhi,8,2832.5,2026-04-22
+T00573,Smartphone,Electronics,Bengaluru,3,22555.38,2026-07-16
+T00574,Olive Oil 1L,Grocery,Hyderabad,4,926.2,2026-05-22
+T00575,Smartphone,Electronics,Bengaluru,3,22117.47,2026-11-08
+T00576,Headphones,Electronics,Mumbai,10,2426.36,2026-09-18
+T00577,Olive Oil 1L,Grocery,Chennai,13,913.16,2026-05-03
+T00578,Basmati Rice 5kg,Grocery,Delhi,11,633.17,2026-11-01
+T00579,Cricket Bat,Sports,Mumbai,15,2307.11,2026-06-12
+T00580,Tea Pack,Grocery,Pune,9,347.23,2026-03-30
+T00581,Basmati Rice 5kg,Grocery,Bengaluru,2,618.58,2026-01-08
+T00582,T-Shirt,Clothing,Kolkata,13,625.35,2026-07-23
+T00583,Cookware Set,Home & Kitchen,Hyderabad,7,2381.66,2026-02-12
+T00584,Football,Sports,Bengaluru,5,1112.77,2026-02-12
+T00585,Tablet,Electronics,Bengaluru,1,18757.66,2026-10-02
+T00586,Tea Pack,Grocery,Delhi,14,354.7,2026-11-26
+T00587,Cookware Set,Home & Kitchen,Delhi,14,2455.19,2026-05-03
+T00588,T-Shirt,Clothing,Kolkata,2,625.48,2026-08-21
+T00589,Cricket Bat,Sports,Delhi,12,2158.04,2026-03-31
+T00590,Smartphone,Electronics,Bengaluru,1,22443.3,2026-09-12
+T00591,Football,Sports,Mumbai,12,1131.13,2026-05-13
+T00592,Microwave Oven,Home & Kitchen,Pune,2,9737.29,2026-03-02
+T00593,Headphones,Electronics,Delhi,5,2576.78,2026-09-26
+T00594,Mixer Grinder,Home & Kitchen,Delhi,9,3198.77,2026-07-04
+T00595,Tea Pack,Grocery,Pune,3,338.34,2026-05-11
+T00596,Tablet,Electronics,Hyderabad,1,18313.42,2026-04-27
+T00597,Cricket Bat,Sports,Mumbai,14,2099.69,2026-01-07
+T00598,Smart Watch,Electronics,Pune,1,7891.18,2026-04-02
+T00599,Tablet,Electronics,Mumbai,3,18545.61,2026-08-03
+T00600,Microwave Oven,Home & Kitchen,Bengaluru,3,9420.44,2026-06-13
+T00601,Tablet,Electronics,Mumbai,3,17771.05,2026-01-27
+T00602,T-Shirt,Clothing,Pune,2,627.24,2026-08-27
+T00603,Air Fryer,Home & Kitchen,Delhi,3,6387.75,2026-08-22
+T00604,Microwave Oven,Home & Kitchen,Mumbai,2,9302.02,2026-11-15
+T00605,Olive Oil 1L,Grocery,Hyderabad,8,908.25,2026-04-11
+T00606,Cricket Bat,Sports,Delhi,15,2123.12,2026-07-29
+T00607,Jacket,Clothing,Bengaluru,12,3547.58,2026-01-05
+T00608,Smart Watch,Electronics,Delhi,3,8279.2,2026-06-07
+T00609,Jeans,Clothing,Hyderabad,1,1785.57,2026-03-14
+T00610,Mixer Grinder,Home & Kitchen,Chennai,4,3054.05,2026-09-24
+T00611,Cookware Set,Home & Kitchen,Delhi,2,2513.89,2026-10-25
+T00612,Cricket Bat,Sports,Kolkata,7,2230.19,2026-02-08
+T00613,Cricket Bat,Sports,Bengaluru,3,2185.7,2026-05-02
+T00614,Air Fryer,Home & Kitchen,Bengaluru,2,6776.93,2026-06-17
+T00615,Olive Oil 1L,Grocery,Pune,4,876.03,2026-03-11
+T00616,Cricket Bat,Sports,Chennai,3,2124.19,2026-08-19
+T00617,Cookware Set,Home & Kitchen,Chennai,6,2308.98,2026-04-17
+T00618,Cookware Set,Home & Kitchen,Mumbai,2,2343.6,2026-02-16
+T00619,Mixer Grinder,Home & Kitchen,Mumbai,14,3108.81,2026-06-17
+T00620,Smartphone,Electronics,Delhi,2,23030.48,2026-09-20
+T00621,Air Fryer,Home & Kitchen,Chennai,1,6708.06,2026-01-16
+T00622,Tea Pack,Grocery,Chennai,4,358.68,2026-02-18
+T00623,Smartphone,Electronics,Mumbai,1,21167.2,2026-04-24
+T00624,Sneakers,Clothing,Delhi,11,2764.23,2026-11-27
+T00625,Football,Sports,Delhi,14,1073.47,2026-02-08
+T00626,Smartphone,Electronics,Delhi,2,22885.49,2026-03-07
+T00627,Mixer Grinder,Home & Kitchen,Mumbai,8,3053.66,2026-01-26
+T00628,Yoga Mat,Sports,Delhi,7,825.73,2026-09-12
+T00629,Tea Pack,Grocery,Mumbai,6,347.43,2026-04-20
+T00630,Air Fryer,Home & Kitchen,Kolkata,1,6464.91,2026-01-18
+T00631,Football,Sports,Chennai,5,1072.04,2026-09-13
+T00632,Yoga Mat,Sports,Mumbai,5,764.88,2026-07-16
+T00633,Basmati Rice 5kg,Grocery,Mumbai,13,659.27,2026-09-27
+T00634,Cricket Bat,Sports,Chennai,13,2307.67,2026-07-03
+T00635,Yoga Mat,Sports,Bengaluru,10,787.52,2026-09-15
+T00636,Olive Oil 1L,Grocery,Mumbai,6,871.18,2026-11-02
+T00637,Headphones,Electronics,Bengaluru,8,2389.65,2026-09-29
+T00638,Cricket Bat,Sports,Hyderabad,2,2304.28,2026-05-07
+T00639,Jacket,Clothing,Pune,13,3511.79,2026-01-29
+T00640,Sneakers,Clothing,Mumbai,14,2759.35,2026-03-30
+T00641,Jacket,Clothing,Kolkata,12,3607.17,2026-07-03
+T00642,Headphones,Electronics,Kolkata,10,2611.89,2026-03-14
+T00643,Sneakers,Clothing,Delhi,,2811.79,2026-09-09
+T00644,Laptop,Electronics,Kolkata,1,53529.43,2026-01-11
+T00645,Basmati Rice 5kg,Grocery,Pune,10,639.06,2026-04-14
+T00646,Jacket,Clothing,Delhi,15,3575.93,2026-06-15
+T00647,Smartphone,Electronics,Pune,1,22190.54,2026-02-26
+T00648,Yoga Mat,Sports,Kolkata,6,836.84,2026-07-22
+T00649,Headphones,Electronics,Hyderabad,3,2450.44,2026-03-22
+T00650,Tea Pack,Grocery,Mumbai,11,366.12,2026-06-12
+T00651,Football,Sports,Mumbai,10,1142.86,2026-07-02
+T00652,Cricket Bat,Sports,Mumbai,12,2173.24,2026-05-31
+T00653,T-Shirt,Clothing,Pune,10,626.93,2026-07-20
+T00654,Cricket Bat,Sports,Mumbai,6,2130.06,2026-11-10
+T00655,Cricket Bat,Sports,Hyderabad,3,2296.07,2026-06-19
+T00656,Smartphone,Electronics,Hyderabad,2,21662.98,2026-03-27
+T00657,Headphones,Electronics,Mumbai,5,2486.66,2026-04-18
+T00658,Headphones,Electronics,Delhi,2,2439.16,2026-01-01
+T00659,Olive Oil 1L,Grocery,Chennai,3,920.93,2026-07-31
+T00660,Olive Oil 1L,Grocery,Pune,2,904.14,2026-09-03
+T00661,Football,Sports,Chennai,4,1128.41,2026-03-25
+T00662,Laptop,Electronics,Delhi,2,53872.0,2026-05-14
+T00663,Headphones,Electronics,Hyderabad,7,2417.53,2026-03-24
+T00664,Tablet,Electronics,Kolkata,1,18795.3,2026-06-23
+T00665,Yoga Mat,Sports,Kolkata,7,816.36,2026-03-26
+T00666,Basmati Rice 5kg,Grocery,Mumbai,6,620.98,2026-04-16
+T00667,Tea Pack,Grocery,Bengaluru,15,351.89,2026-10-04
+T00668,Air Fryer,Home & Kitchen,Kolkata,1,6329.41,2026-07-21
+T00669,Yoga Mat,Sports,Chennai,6,772.29,2026-01-02
+T00670,Headphones,Electronics,Chennai,11,2580.97,2026-11-04
+T00671,T-Shirt,Clothing,Bengaluru,3,571.54,2026-11-23
+T00672,Smart Watch,Electronics,Chennai,2,8275.02,2026-07-23
+T00673,Tea Pack,Grocery,Chennai,11,341.78,2026-10-06
+T00674,Jacket,Clothing,Chennai,6,3634.92,2026-04-06
+T00675,Headphones,Electronics,Pune,5,2484.94,2026-04-26
+T00676,Mixer Grinder,Home & Kitchen,Delhi,12,3088.36,2026-02-19
+T00677,Cookware Set,Home & Kitchen,Kolkata,10,2512.97,2026-04-27
+T00678,Smart Watch,Electronics,Hyderabad,2,8254.72,2026-10-02
+T00679,Tea Pack,Grocery,Delhi,8,363.36,2026-06-03
+T00680,Tea Pack,Grocery,Pune,10,333.72,2026-09-22
+T00681,Football,Sports,Pune,3,1153.1,2026-03-03
+T00682,Basmati Rice 5kg,Grocery,Pune,3,679.19,2026-04-19
+T00683,Jeans,Clothing,Mumbai,2,1717.68,2026-08-11
+T00684,Jacket,Clothing,Delhi,12,3436.91,2026-02-04
+T00685,Tea Pack,Grocery,Kolkata,6,346.41,2026-05-22
+T00686,Basmati Rice 5kg,Grocery,Kolkata,10,668.63,2026-10-28
+T00687,Basmati Rice 5kg,Grocery,Kolkata,3,644.44,2026-10-18
+T00688,Cricket Bat,Sports,Pune,10,2293.48,2026-02-21
+T00689,Air Fryer,Home & Kitchen,Hyderabad,2,6745.63,2026-07-16
+T00690,Tea Pack,Grocery,Bengaluru,1,353.81,2026-03-30
+T00691,Basmati Rice 5kg,Grocery,Delhi,11,657.69,2026-07-25
+T00692,Olive Oil 1L,Grocery,Bengaluru,1,917.15,2026-09-01
+T00693,Mixer Grinder,Home & Kitchen,Bengaluru,13,3148.12,2026-06-05
+T00694,Cookware Set,Home & Kitchen,Pune,11,2485.98,2026-02-20
+T00695,Jeans,Clothing,Pune,12,1764.09,2026-08-15
+T00696,Air Fryer,Home & Kitchen,Delhi,3,6648.72,2026-11-27
+T00697,Sneakers,Clothing,Hyderabad,14,2719.19,2026-07-28
+T00698,Tea Pack,Grocery,Kolkata,14,362.85,2026-01-29
+T00699,T-Shirt,Clothing,Mumbai,9,588.67,2026-07-26
+T00700,Football,Sports,Pune,4,1048.18,2026-04-13
+T00701,Smartphone,Electronics,Hyderabad,1,20972.76,2026-07-04
+T00702,Jacket,Clothing,Chennai,8,3453.92,2026-09-16
+T00703,Laptop,Electronics,Chennai,2,53580.66,2026-11-01
+T00704,Sneakers,Clothing,Mumbai,6,2824.33,2026-06-26
+T00705,Mixer Grinder,Home & Kitchen,Mumbai,7,3131.22,2026-01-26
+T00706,Cricket Bat,Sports,Hyderabad,11,2278.56,2026-04-26
+T00707,Jacket,Clothing,Pune,9,3553.06,2026-01-11
+T00708,Smart Watch,Electronics,Kolkata,3,8329.21,2026-03-30
+T00709,Smartphone,Electronics,Bengaluru,2,21455.26,2026-11-26
+T00710,Olive Oil 1L,Grocery,Mumbai,8,931.64,2026-05-10
+T00711,Olive Oil 1L,Grocery,Chennai,14,915.95,2026-11-16
+T00712,Cricket Bat,Sports,Kolkata,11,2091.62,2026-07-11
+T00713,Football,Sports,Chennai,11,1076.09,2026-02-25
+T00714,Headphones,Electronics,Pune,11,2622.09,2026-06-16
+T00715,Air Fryer,Home & Kitchen,Mumbai,3,6601.48,2026-06-02
+T00716,Jeans,Clothing,Chennai,13,1871.94,2026-11-04
+T00717,Microwave Oven,Home & Kitchen,Bengaluru,3,9710.22,2026-09-12
+T00718,Cookware Set,Home & Kitchen,Kolkata,12,2377.1,2026-01-19
+T00719,Cricket Bat,Sports,Hyderabad,12,2165.5,2026-04-24
+T00720,Football,Sports,Kolkata,15,1131.34,2026-07-03
+T00721,Microwave Oven,Home & Kitchen,Bengaluru,3,9823.61,2026-04-03
+T00722,Smart Watch,Electronics,Pune,2,7702.36,2026-10-14
+T00723,Jacket,Clothing,Mumbai,4,3554.05,2026-07-01
+T00724,Cookware Set,Home & Kitchen,Bengaluru,6,2469.14,2026-07-10
+T00725,Yoga Mat,Sports,Delhi,2,797.1,2026-08-29
+T00726,Football,Sports,Mumbai,2,1148.87,2026-08-30
+T00727,Cricket Bat,Sports,Bengaluru,7,2280.85,2026-09-29
+T00728,Basmati Rice 5kg,Grocery,Mumbai,3,674.11,2026-03-12
+T00729,Cookware Set,Home & Kitchen,Mumbai,15,2516.93,2026-08-23
+T00730,Microwave Oven,Home & Kitchen,Hyderabad,2,9764.99,2026-06-20
+T00731,Jacket,Clothing,Bengaluru,1,3547.07,2026-08-20
+T00732,Jeans,Clothing,Pune,3,1813.73,2026-09-08
+T00733,Smartphone,Electronics,Chennai,3,22251.86,2026-08-08
+T00734,Olive Oil 1L,Grocery,Mumbai,1,889.5,2026-10-01
+T00735,Mixer Grinder,Home & Kitchen,Mumbai,13,3325.44,2026-09-29
+T00736,Laptop,Electronics,Hyderabad,1,55696.78,2026-04-26
+T00737,Air Fryer,Home & Kitchen,Kolkata,2,6258.81,2026-09-15
+T00738,Microwave Oven,Home & Kitchen,Bengaluru,1,9087.02,2026-06-02
+T00739,Tea Pack,Grocery,Chennai,9,350.71,2026-06-22
+T00740,Jacket,Clothing,Pune,8,3673.65,2026-07-03
+T00741,Jeans,Clothing,Delhi,15,1880.66,2026-07-26
+T00742,Jeans,Clothing,Hyderabad,3,1840.89,2026-04-19
+T00743,Tablet,Electronics,Hyderabad,1,18008.34,2026-07-07
+T00744,Smart Watch,Electronics,Kolkata,2,8301.24,2026-10-01
+T00745,Tablet,Electronics,Hyderabad,3,18890.42,2026-02-25
+T00746,Laptop,Electronics,Chennai,2,56043.62,2026-08-16
+T00747,Tablet,Electronics,Mumbai,3,17554.93,2026-03-20
+T00748,Headphones,Electronics,Bengaluru,2,2480.22,2026-09-24
+T00749,Football,Sports,Kolkata,7,1122.08,2026-02-23
+T00750,Cricket Bat,Sports,Chennai,13,2152.2,2026-02-24
+T00751,Jeans,Clothing,Mumbai,14,1850.03,2026-09-25
+T00752,,Home & Kitchen,Chennai,1,2350.88,2026-10-08
+T00753,Sneakers,Clothing,Hyderabad,1,2752.57,2026-01-07
+T00754,Laptop,Electronics,Mumbai,3,56843.78,2026-09-10
+T00755,Tablet,Electronics,Bengaluru,3,17235.09,2026-02-21
+T00756,Sneakers,Clothing,Chennai,5,2936.83,2026-05-16
+T00757,Laptop,Electronics,Bengaluru,1,56722.48,2026-05-29
+T00758,Cookware Set,Home & Kitchen,Delhi,2,2457.25,2026-01-24
+T00759,Jeans,Clothing,Kolkata,15,1769.16,2026-08-13
+T00760,Mixer Grinder,Home & Kitchen,Delhi,6,3159.24,2026-04-04
+T00761,Olive Oil 1L,Grocery,Hyderabad,5,941.61,2026-07-17
+T00762,Olive Oil 1L,Grocery,Delhi,13,913.4,2026-03-27
+T00763,T-Shirt,Clothing,Delhi,14,628.89,2026-03-23
+T00764,Tea Pack,Grocery,Mumbai,10,349.39,2026-08-13
+T00765,Yoga Mat,Sports,Pune,10,822.33,2026-01-15
+T00766,Sneakers,Clothing,Chennai,2,2917.71,2026-07-30
+T00767,Laptop,Electronics,Hyderabad,2,53688.87,2026-01-07
+T00768,Football,Sports,Hyderabad,10,1108.43,2026-04-25
+T00769,Mixer Grinder,Home & Kitchen,Chennai,12,3178.51,2026-05-08
+T00770,Cookware Set,Home & Kitchen,Kolkata,14,2315.68,2026-10-13
+T00771,Laptop,Electronics,Pune,1,55788.69,2026-09-16
+T00772,Olive Oil 1L,Grocery,Bengaluru,2,933.25,2026-09-09
+T00773,Jacket,Clothing,Mumbai,1,3664.55,2026-09-17
+T00774,Football,Sports,Delhi,14,1086.65,2026-05-01
+T00775,Olive Oil 1L,Grocery,Pune,8,927.11,2026-02-15
+T00776,Olive Oil 1L,Grocery,Delhi,8,883.45,2026-01-10
+T00777,Olive Oil 1L,Grocery,Pune,9,858.22,2026-01-01
+T00778,Tablet,Electronics,Kolkata,3,18833.71,2026-06-05
+T00779,Cricket Bat,Sports,Bengaluru,8,2234.01,2026-06-24
+T00780,Smartphone,Electronics,Pune,2,22757.5,2026-10-14
+T00781,Football,Sports,Hyderabad,11,1097.04,2026-07-06
+T00782,Basmati Rice 5kg,Grocery,Delhi,11,623.83,2026-04-24
+T00783,Air Fryer,Home & Kitchen,Kolkata,2,6714.42,2026-10-08
+T00784,Mixer Grinder,Home & Kitchen,Mumbai,3,3054.65,2026-09-10
+T00785,Basmati Rice 5kg,Grocery,Delhi,4,634.03,2026-04-07
+T00786,Basmati Rice 5kg,Grocery,Hyderabad,13,647.21,2026-04-08
+T00787,Mixer Grinder,Home & Kitchen,Pune,1,3282.29,2026-11-21
+T00788,Cricket Bat,Sports,Hyderabad,8,2259.87,2026-08-23
+T00789,Football,Sports,Kolkata,8,1059.81,2026-01-03
+T00790,Tablet,Electronics,Kolkata,3,18783.55,2026-09-05
+T00791,Jeans,Clothing,Chennai,3,1841.49,2026-02-23
+T00792,Football,Sports,Chennai,9,1142.1,2026-07-16
+T00793,Football,Sports,Bengaluru,5,1128.86,2026-07-23
+T00794,Cookware Set,Home & Kitchen,Kolkata,3,2473.15,2026-07-31
+T00795,Yoga Mat,Sports,Hyderabad,9,827.45,2026-06-10
+T00796,Football,Sports,Hyderabad,4,1068.91,2026-11-16
+T00797,Air Fryer,Home & Kitchen,Kolkata,1,6773.77,2026-04-02
+T00798,Football,Sports,Pune,12,1115.06,2026-03-01
+T00799,Cookware Set,Home & Kitchen,Hyderabad,11,2419.87,2026-08-02
+T00800,Yoga Mat,Sports,Kolkata,7,830.2,2026-01-07
+T00801,Laptop,Electronics,Mumbai,1,54344.79,2026-01-29
+T00802,Microwave Oven,Home & Kitchen,Mumbai,3,9959.36,2026-05-09
+T00803,Headphones,Electronics,Bengaluru,9,2426.0,2026-01-17
+T00804,Basmati Rice 5kg,Grocery,Pune,11,657.55,2026-10-15
+T00805,Sneakers,Clothing,Hyderabad,13,2726.53,2026-05-28
+T00806,Smart Watch,Electronics,Kolkata,3,7910.04,2026-06-10
+T00807,Laptop,Electronics,Pune,1,56340.18,2026-11-14
+T00808,Basmati Rice 5kg,Grocery,Pune,12,676.75,2026-07-08
+T00809,Football,Sports,Bengaluru,4,1126.23,2026-04-10
+T00810,Basmati Rice 5kg,Grocery,Mumbai,2,681.42,2026-04-06
+T00811,Cricket Bat,Sports,Kolkata,7,2172.98,2026-05-23
+T00812,Microwave Oven,Home & Kitchen,Bengaluru,2,9177.88,2026-01-03
+T00813,Tea Pack,Grocery,Bengaluru,1,365.31,2026-03-20
+T00814,Cricket Bat,Sports,Pune,11,2260.21,2026-11-12
+T00815,Cookware Set,Home & Kitchen,Delhi,9,2469.58,2026-07-03
+T00816,Microwave Oven,Home & Kitchen,Pune,3,9934.14,2026-02-04
+T00817,Cricket Bat,Sports,Delhi,9,2181.5,2026-07-26
+T00818,Microwave Oven,Home & Kitchen,Bengaluru,3,9864.23,2026-06-19
+T00819,Air Fryer,Home & Kitchen,Chennai,3,6316.99,2026-09-29
+T00820,Football,Sports,Chennai,11,1045.97,2026-06-27
+T00821,Jeans,Clothing,Chennai,11,1882.6,2026-06-14
+T00822,Smart Watch,Electronics,Delhi,3,7805.27,2026-05-25
+T00823,Yoga Mat,Sports,Chennai,9,801.14,2026-08-17
+T00824,Headphones,Electronics,Kolkata,4,2599.57,2026-06-14
+T00825,Laptop,Electronics,Delhi,3,53170.67,2026-10-01
+T00826,Smartphone,Electronics,Pune,1,22374.74,2026-08-06
+T00827,Smartphone,Electronics,Hyderabad,3,22083.06,2026-08-11
+T00828,Smartphone,Electronics,Delhi,3,20952.26,2026-06-19
+T00829,Laptop,Electronics,Delhi,2,52548.47,2026-10-13
+T00830,Cricket Bat,Sports,Chennai,7,2290.42,2026-07-18
+T00831,Olive Oil 1L,Grocery,Kolkata,7,883.48,2026-03-02
+T00832,Tablet,Electronics,Delhi,3,17213.83,2026-10-27
+T00833,Headphones,Electronics,Pune,2,2607.01,2026-05-29
+T00834,Mixer Grinder,Home & Kitchen,Chennai,15,3130.09,2026-08-13
+T00835,Tea Pack,Grocery,Mumbai,3,333.58,2026-10-01
+T00836,Sneakers,Clothing,Bengaluru,14,2883.1,2026-10-07
+T00837,Jacket,Clothing,Delhi,15,3562.05,2026-07-11
+T00838,Football,Sports,Kolkata,1,1060.55,2026-01-03
+T00839,Yoga Mat,Sports,Mumbai,2,802.97,2026-06-06
+T00840,Microwave Oven,Home & Kitchen,Mumbai,3,9417.02,2026-09-20
+T00841,Jeans,Clothing,Mumbai,14,1749.74,2026-05-10
+T00842,Smartphone,Electronics,Pune,3,22376.15,2026-01-28
+T00843,Yoga Mat,Sports,Hyderabad,2,811.57,2026-05-29
+T00844,Headphones,Electronics,Chennai,12,2399.55,2026-10-25
+T00845,Air Fryer,Home & Kitchen,Delhi,3,6258.34,2026-05-01
+T00846,Mixer Grinder,Home & Kitchen,Chennai,6,3328.04,2026-09-06
+T00847,Air Fryer,Home & Kitchen,Kolkata,1,6625.75,2026-10-17
+T00848,Air Fryer,Home & Kitchen,Bengaluru,1,6798.13,2026-01-03
+T00849,Jeans,Clothing,Bengaluru,11,1838.2,2026-08-12
+T00850,Microwave Oven,Home & Kitchen,Chennai,2,9670.6,2026-09-03
+T00851,Olive Oil 1L,Grocery,Delhi,8,924.73,2026-10-10
+T00852,T-Shirt,Clothing,Kolkata,14,620.51,2026-03-13
+T00853,Jacket,Clothing,Hyderabad,11,3581.74,2026-02-09
+T00854,Laptop,Electronics,Pune,3,56922.73,2026-01-16
+T00855,Football,Sports,Delhi,10,1089.56,2026-04-19
+T00856,Yoga Mat,Sports,Hyderabad,9,803.48,2026-08-30
+T00857,Jacket,Clothing,Hyderabad,15,3462.37,2026-10-29
+T00858,Microwave Oven,Home & Kitchen,Chennai,3,9466.47,2026-02-16
+T00859,Mixer Grinder,Home & Kitchen,Hyderabad,14,3252.06,2026-11-11
+T00860,Jeans,Clothing,Kolkata,3,1790.32,2026-10-17
+T00861,Sneakers,Clothing,Pune,1,2922.97,2026-04-23
+T00862,Basmati Rice 5kg,Grocery,Delhi,6,621.59,2026-04-30
+T00863,Jacket,Clothing,Delhi,15,3460.83,2026-08-21
+T00864,Headphones,Electronics,Pune,9,2400.81,2026-11-21
+T00865,Air Fryer,Home & Kitchen,Chennai,3,6551.11,2026-03-31
+T00866,Olive Oil 1L,Grocery,Kolkata,15,907.89,2026-02-09
+T00867,Cookware Set,Home & Kitchen,Chennai,4,2513.44,2026-09-22
+T00868,Air Fryer,Home & Kitchen,Delhi,2,6491.46,2026-11-06
+T00869,Cricket Bat,Sports,Kolkata,4,2186.78,2026-02-09
+T00870,Microwave Oven,Home & Kitchen,Kolkata,1,9167.73,2026-07-05
+T00871,Smartphone,Electronics,Chennai,2,21812.15,2026-02-28
+T00872,Olive Oil 1L,Grocery,Delhi,3,873.96,2026-07-30
+T00873,T-Shirt,Clothing,Mumbai,10,577.67,2026-03-24
+T00874,Cricket Bat,Sports,Mumbai,3,2285.98,2026-01-29
+T00875,Microwave Oven,Home & Kitchen,Kolkata,2,9515.81,2026-11-03
+T00876,Headphones,Electronics,Kolkata,4,2611.81,2026-08-18
+T00877,Olive Oil 1L,Grocery,Kolkata,14,870.35,2026-07-30
+T00878,Jeans,Clothing,Mumbai,9,1822.18,2026-05-16
+T00879,Cookware Set,Home & Kitchen,Chennai,2,2423.17,2026-04-28
+T00880,Basmati Rice 5kg,Grocery,Pune,4,624.56,2026-09-25
+T00881,Football,Sports,Delhi,3,1091.18,2026-11-07
+T00882,Sneakers,Clothing,Pune,10,2912.45,2026-01-20
+T00883,Football,Sports,Hyderabad,2,1127.76,2026-09-04
+T00884,T-Shirt,Clothing,Kolkata,13,623.82,2026-08-09
+T00885,Olive Oil 1L,Grocery,Chennai,12,933.73,2026-09-29
+T00886,Sneakers,Clothing,Kolkata,7,2881.08,2026-06-29
+T00887,Cricket Bat,Sports,Pune,5,2183.61,2026-09-02
+T00888,T-Shirt,Clothing,Chennai,15,587.0,2026-10-06
+T00889,Microwave Oven,Home & Kitchen,Kolkata,3,9030.2,2026-01-04
+T00890,Cricket Bat,Sports,Hyderabad,7,2204.35,2026-04-16
+T00891,Cookware Set,Home & Kitchen,Hyderabad,3,2366.94,2026-08-07
+T00892,Yoga Mat,Sports,Kolkata,9,780.9,2026-08-05
+T00893,Air Fryer,Home & Kitchen,Chennai,2,6819.67,2026-04-15
+T00894,Football,Sports,Kolkata,6,1098.07,2026-10-14
+T00895,Olive Oil 1L,Grocery,Pune,10,943.97,2026-06-26
+T00896,Tea Pack,Grocery,Hyderabad,14,337.33,2026-03-02
+T00897,Sneakers,Clothing,Mumbai,3,2879.27,2026-02-21
+T00898,Yoga Mat,Sports,Kolkata,13,822.89,2026-10-09
+T00899,Smartphone,Electronics,Pune,3,21756.03,2026-01-03
+T00900,Smartphone,Electronics,Delhi,3,21937.67,2026-08-11
+T00901,Headphones,Electronics,Delhi,2,2430.44,2026-11-08
+T00902,Olive Oil 1L,Grocery,Hyderabad,9,910.26,2026-05-27
+T00903,,Sports,Hyderabad,14,2298.06,2026-03-31
+T00904,Olive Oil 1L,Grocery,Bengaluru,14,855.96,2026-09-23
+T00905,T-Shirt,Clothing,Hyderabad,9,617.04,2026-09-22
+T00906,Jeans,Clothing,Hyderabad,6,1831.32,2026-05-03
+T00907,Smartphone,Electronics,Bengaluru,2,21091.05,2026-07-24
+T00908,Olive Oil 1L,Grocery,Hyderabad,9,907.75,2026-01-08
+T00909,Laptop,Electronics,Kolkata,3,55272.76,2026-10-14
+T00910,Air Fryer,Home & Kitchen,Kolkata,2,6801.14,2026-04-26
+T00911,Sneakers,Clothing,Bengaluru,10,2920.32,2026-01-03
+T00912,Sneakers,Clothing,Kolkata,9,2801.75,2026-02-07
+T00913,Air Fryer,Home & Kitchen,Kolkata,3,6790.56,2026-05-12
+T00914,Yoga Mat,Sports,Chennai,7,815.54,2026-10-16
+T00915,Jacket,Clothing,Kolkata,8,3661.43,2026-08-24
+T00916,Smart Watch,Electronics,Hyderabad,1,7693.01,2026-07-15
+T00917,Jeans,Clothing,Kolkata,7,1854.03,2026-06-30
+T00918,Cricket Bat,Sports,Bengaluru,5,2244.18,2026-05-08
+T00919,Smart Watch,Electronics,Kolkata,2,8138.96,2026-02-08
+T00920,Sneakers,Clothing,Bengaluru,4,2747.88,2026-10-21
+T00921,Jeans,Clothing,Hyderabad,4,1799.82,2026-05-01
+T00922,Jacket,Clothing,Pune,4,3397.37,2026-05-08
+T00923,Yoga Mat,Sports,Delhi,2,772.48,2026-03-03
+T00924,Tea Pack,Grocery,Delhi,14,332.73,2026-10-05
+T00925,Olive Oil 1L,Grocery,Pune,8,910.86,2026-10-22
+T00926,Cookware Set,Home & Kitchen,Bengaluru,13,2323.89,2026-09-19
+T00927,Basmati Rice 5kg,Grocery,Kolkata,3,666.26,2026-01-28
+T00928,Olive Oil 1L,Grocery,Bengaluru,1,939.57,2026-09-15
+T00929,Tea Pack,Grocery,Hyderabad,8,359.66,2026-03-03
+T00930,Yoga Mat,Sports,Hyderabad,1,785.25,2026-01-07
+T00931,Sneakers,Clothing,Kolkata,6,2822.68,2026-07-05
+T00932,Microwave Oven,Home & Kitchen,Chennai,1,9546.14,2026-05-18
+T00933,Yoga Mat,Sports,Mumbai,8,789.27,2026-08-06
+T00934,Tea Pack,Grocery,Bengaluru,6,358.83,2026-07-25
+T00935,Basmati Rice 5kg,Grocery,Pune,10,654.64,2026-04-28
+T00936,Headphones,Electronics,Pune,9,2576.02,2026-08-10
+T00937,Basmati Rice 5kg,Grocery,Chennai,12,626.98,2026-03-18
+T00938,Smartphone,Electronics,Kolkata,1,21827.35,2026-11-19
+T00939,Football,Sports,Bengaluru,8,1079.73,2026-06-03
+T00940,Football,Sports,Delhi,2,1050.25,2026-03-25
+T00941,Jacket,Clothing,Chennai,11,3491.79,2026-02-19
+T00942,Air Fryer,Home & Kitchen,Pune,3,6409.63,2026-10-13
+T00943,Air Fryer,Home & Kitchen,Pune,1,6187.89,2026-06-29
+T00944,Cricket Bat,Sports,Mumbai,11,2216.91,2026-10-03
+T00945,Air Fryer,Home & Kitchen,Pune,3,6386.31,2026-09-07
+T00946,Basmati Rice 5kg,Grocery,Hyderabad,5,642.27,2026-08-26
+T00947,Jeans,Clothing,Chennai,15,1825.3,2026-06-22
+T00948,Football,Sports,Delhi,15,1089.52,2026-02-06
+T00949,Jacket,Clothing,Hyderabad,6,3404.88,2026-05-30
+T00950,Cookware Set,Home & Kitchen,Hyderabad,8,2345.1,2026-07-05
+T00951,Football,Sports,Mumbai,7,1151.21,2026-03-27
+T00952,Smartphone,Electronics,Hyderabad,3,22501.1,2026-05-09
+T00953,Smartphone,Electronics,Delhi,1,21267.2,2026-02-18
+T00954,Tea Pack,Grocery,Kolkata,13,334.38,2026-07-23
+T00955,Laptop,Electronics,Hyderabad,1,53693.49,2026-02-13
+T00956,Olive Oil 1L,Grocery,Chennai,12,875.64,2026-05-26
+T00957,Jeans,Clothing,Delhi,3,1804.81,2026-01-15
+T00958,Air Fryer,Home & Kitchen,Bengaluru,2,6736.76,2026-10-04
+T00959,Yoga Mat,Sports,Mumbai,12,770.81,2026-10-04
+T00960,Football,Sports,Kolkata,12,1095.22,2026-11-22
+T00961,Tea Pack,Grocery,Bengaluru,9,354.89,2026-06-08
+T00962,Tea Pack,Grocery,Bengaluru,2,340.45,2026-08-15
+T00963,Cookware Set,Home & Kitchen,Delhi,5,2342.35,2026-01-06
+T00964,Cricket Bat,Sports,Delhi,8,2165.65,2026-10-01
+T00965,Olive Oil 1L,Grocery,Pune,13,881.96,2026-08-09
+T00966,Microwave Oven,Home & Kitchen,Mumbai,3,9781.93,2026-07-11
+T00967,Tea Pack,Grocery,Hyderabad,4,347.8,2026-03-25
+T00968,Olive Oil 1L,Grocery,Hyderabad,2,874.85,2026-08-05
+T00969,Jacket,Clothing,Pune,12,3424.64,2026-09-30
+T00970,Cookware Set,Home & Kitchen,Mumbai,2,2325.12,2026-04-04
+T00971,Mixer Grinder,Home & Kitchen,Bengaluru,10,3243.81,2026-08-20
+T00972,Yoga Mat,Sports,Delhi,1,775.02,2026-03-19
+T00973,Cricket Bat,Sports,Bengaluru,2,2130.91,2026-05-25
+T00974,Sneakers,Clothing,Mumbai,4,2863.59,2026-02-16
+T00975,Smart Watch,Electronics,Pune,2,7773.75,2026-06-09
+T00976,Olive Oil 1L,Grocery,Bengaluru,13,896.73,2026-01-17
+T00977,Smartphone,Electronics,Kolkata,2,21023.28,2026-02-06
+T00978,Basmati Rice 5kg,Grocery,Pune,14,629.99,2026-05-09
+T00979,Basmati Rice 5kg,Grocery,Chennai,13,625.43,2026-05-08
+T00980,Basmati Rice 5kg,Grocery,Chennai,1,665.45,2026-04-12
+T00981,Tablet,Electronics,Chennai,1,18298.81,2026-08-31
+T00982,Air Fryer,Home & Kitchen,Hyderabad,3,6278.1,2026-01-22
+T00983,Football,Sports,Bengaluru,8,1058.44,2026-11-23
+T00984,Jacket,Clothing,Delhi,14,3635.63,2026-04-22
+T00985,Sneakers,Clothing,Kolkata,3,2750.86,2026-05-22
+T00986,Smart Watch,Electronics,Kolkata,1,8231.32,2026-01-22
+T00987,Tea Pack,Grocery,Mumbai,6,353.37,2026-02-15
+T00988,Sneakers,Clothing,Pune,10,2685.59,2026-06-23
+T00989,Laptop,Electronics,Pune,1,54205.35,2026-10-02
+T00990,Smartphone,Electronics,Pune,2,21973.25,2026-10-13
+T00991,Cookware Set,Home & Kitchen,Bengaluru,1,2455.97,2026-07-13
+T00992,Jacket,Clothing,Kolkata,8,3639.53,2026-08-13
+T00993,Cookware Set,Home & Kitchen,Bengaluru,3,2325.55,2026-10-06
+T00994,Cookware Set,Home & Kitchen,Pune,14,2346.08,2026-11-03
+T00995,Cricket Bat,Sports,Bengaluru,3,2105.15,2026-08-19
+T00996,Air Fryer,Home & Kitchen,Chennai,3,6470.15,2026-09-17
+T00997,T-Shirt,Clothing,Mumbai,6,607.18,2026-11-14
+T00998,Mixer Grinder,Home & Kitchen,Mumbai,9,3250.65,2026-07-18
+T00999,Football,Sports,Kolkata,9,1099.73,2026-03-20
+T01000,Air Fryer,Home & Kitchen,Delhi,2,6441.37,2026-02-26
+T01001,Football,Sports,Mumbai,14,1052.33,2026-03-08
+T01002,Smartphone,Electronics,Delhi,1,21135.52,2026-02-20
+T01003,Football,Sports,Kolkata,11,1136.99,2026-09-08
+T01004,Football,Sports,Mumbai,1,1109.93,2026-07-07
+T01005,Football,Sports,Hyderabad,15,1052.8,2026-04-17
+T01006,Basmati Rice 5kg,Grocery,Bengaluru,11,647.92,2026-02-01
+T01007,Football,Sports,Pune,7,1148.21,2026-07-08
+T01008,Tablet,Electronics,Pune,1,17578.47,2026-02-06
+T01009,Mixer Grinder,Home & Kitchen,Delhi,9,3342.27,2026-02-19
+T01010,Sneakers,Clothing,Kolkata,9,2713.05,2026-05-08
+T01011,Sneakers,Clothing,Kolkata,13,2868.91,2026-11-23
+T01012,Cookware Set,Home & Kitchen,Mumbai,7,2448.61,2026-02-23
+T01013,Sneakers,Clothing,Kolkata,11,2801.31,2026-03-22
+T01014,Yoga Mat,Sports,Kolkata,15,834.68,2026-06-11
+T01015,Air Fryer,Home & Kitchen,Pune,3,6443.02,2026-08-09
+T01016,Microwave Oven,Home & Kitchen,Pune,1,9559.99,2026-07-12
+T01017,Football,Sports,Chennai,8,1072.95,2026-08-18
+T01018,Laptop,Electronics,Kolkata,3,57656.26,2026-01-09
+T01019,Jacket,Clothing,Pune,4,3327.3,2026-04-20
+T01020,Mixer Grinder,Home & Kitchen,Kolkata,12,3286.89,2026-05-22
+T01021,Football,Sports,Delhi,10,1107.77,2026-03-21
+T01022,Smart Watch,Electronics,Bengaluru,1,7884.52,2026-05-16
+T01023,Cricket Bat,Sports,Delhi,13,2141.26,2026-06-03
+T01024,Yoga Mat,Sports,Hyderabad,4,805.53,2026-02-09
+T01025,Cookware Set,Home & Kitchen,Pune,14,2321.5,2026-10-23
+T01026,Tablet,Electronics,Chennai,1,18256.06,2026-10-23
+T01027,Laptop,Electronics,Pune,2,57320.29,2026-06-28
+T01028,Olive Oil 1L,Grocery,Hyderabad,2,938.72,2026-04-27
+T01029,Cricket Bat,Sports,Delhi,11,2229.46,2026-07-15
+T01030,Mixer Grinder,Home & Kitchen,Bengaluru,10,3142.18,2026-03-18
+T01031,Football,Sports,Chennai,1,1069.29,2026-07-21
+T01032,Football,Sports,Bengaluru,4,1100.52,2026-08-10
+T01033,Basmati Rice 5kg,Grocery,Kolkata,2,626.09,2026-09-01
+T01034,Tablet,Electronics,Kolkata,1,17818.54,2026-07-24
+T01035,Tea Pack,Grocery,Kolkata,3,337.06,2026-09-04
+T01036,Sneakers,Clothing,Kolkata,10,2770.69,2026-04-11
+T01037,Football,Sports,Bengaluru,4,1102.67,2026-02-06
+T01038,Olive Oil 1L,Grocery,Delhi,10,916.63,2026-02-15
+T01039,Olive Oil 1L,Grocery,Bengaluru,4,887.87,2026-06-14
+T01040,Football,Sports,Bengaluru,5,1047.66,2026-03-28
+T01041,Yoga Mat,Sports,Pune,8,809.85,2026-01-23
+T01042,Jeans,Clothing,Delhi,3,1833.36,2026-02-13
+T01043,Smartphone,Electronics,Delhi,1,22987.67,2026-05-28
+T01044,Mixer Grinder,Home & Kitchen,Bengaluru,8,3137.64,2026-01-12
+T01045,Jeans,Clothing,Kolkata,9,1746.68,2026-05-13
+T01046,Tea Pack,Grocery,Chennai,3,358.05,2026-01-10
+T01047,Football,Sports,Delhi,5,1102.95,2026-03-29
+T01048,Microwave Oven,Home & Kitchen,Delhi,3,9774.73,2026-05-19
+T01049,Tea Pack,Grocery,Hyderabad,2,365.58,2026-07-18
+T01050,Air Fryer,Home & Kitchen,,1,6736.78,2026-05-30
+T01051,Basmati Rice 5kg,Grocery,Bengaluru,9,681.19,2026-02-20
+T01052,Tea Pack,Grocery,Kolkata,3,351.1,2026-04-12
+T01053,Tea Pack,Grocery,Mumbai,1,364.92,2026-01-21
+T01054,Yoga Mat,Sports,Delhi,7,786.69,2026-03-22
+T01055,Air Fryer,Home & Kitchen,Kolkata,2,6406.0,2026-05-01
+T01056,Mixer Grinder,Home & Kitchen,Pune,15,3240.25,2026-07-18
+T01057,Tablet,Electronics,Bengaluru,1,18808.41,2026-03-19
+T01058,Tea Pack,Grocery,Kolkata,12,337.3,2026-07-15
+T01059,Football,Sports,Kolkata,7,1120.52,2026-05-04
+T01060,Sneakers,Clothing,Bengaluru,15,2931.75,2026-11-06
+T01061,Tea Pack,Grocery,Kolkata,11,337.11,2026-03-12
+T01062,Football,Sports,Bengaluru,14,1133.01,2026-03-12
+T01063,Cricket Bat,Sports,Hyderabad,15,2184.61,2026-03-16
+T01064,Cricket Bat,Sports,Hyderabad,9,2159.85,2026-09-30
+T01065,Smartphone,Electronics,Pune,1,21598.71,2026-01-16
+T01066,Cookware Set,Home & Kitchen,Hyderabad,5,2510.69,2026-08-15
+T01067,Microwave Oven,Home & Kitchen,Mumbai,1,9765.15,2026-03-09
+T01068,Tablet,Electronics,Kolkata,3,18210.5,2026-10-18
+T01069,Jeans,Clothing,Delhi,1,1751.56,2026-07-03
+T01070,Basmati Rice 5kg,Grocery,Hyderabad,10,650.15,2026-08-29
+T01071,Microwave Oven,Home & Kitchen,Mumbai,2,9834.52,2026-08-31
+T01072,Jeans,Clothing,Bengaluru,7,1750.73,2026-01-08
+T01073,Basmati Rice 5kg,Grocery,Delhi,4,665.75,2026-04-15
+T01074,Sneakers,Clothing,Pune,8,2902.8,2026-06-16
+T01075,Basmati Rice 5kg,Grocery,Kolkata,13,645.29,2026-01-22
+T01076,Tea Pack,Grocery,Kolkata,10,343.45,2026-10-20
+T01077,Football,Sports,Kolkata,12,1115.55,2026-01-20
+T01078,Smart Watch,Electronics,Kolkata,1,7965.52,2026-05-06
+T01079,Yoga Mat,Sports,Chennai,1,838.71,2026-10-13
+T01080,Football,Sports,Chennai,4,1150.89,2026-05-30
+T01081,Olive Oil 1L,Grocery,Mumbai,5,924.63,2026-08-25
+T01082,Olive Oil 1L,Grocery,Mumbai,1,910.18,2026-09-22
+T01083,Tea Pack,Grocery,Delhi,12,348.31,2026-09-14
+T01084,Jeans,Clothing,Delhi,6,1780.75,2026-08-19
+T01085,Sneakers,Clothing,Chennai,12,2825.29,2026-04-14
+T01086,Headphones,Electronics,Hyderabad,11,2456.02,2026-03-25
+T01087,Laptop,Electronics,Bengaluru,2,52877.91,2026-11-21
+T01088,Tablet,Electronics,Kolkata,3,18373.1,2026-09-19
+T01089,Sneakers,Clothing,Bengaluru,1,2814.1,2026-03-29
+T01090,Football,Sports,Mumbai,3,1139.89,2026-03-16
+T01091,Smart Watch,Electronics,Bengaluru,3,7846.45,2026-08-17
+T01092,T-Shirt,Clothing,Kolkata,4,623.91,2026-01-02
+T01093,Mixer Grinder,Home & Kitchen,Kolkata,14,3186.77,2026-09-13
+T01094,Tablet,Electronics,Kolkata,1,18688.87,2026-04-22
+T01095,Olive Oil 1L,Grocery,Kolkata,2,891.91,2026-11-04
+T01096,Smartphone,Electronics,Hyderabad,2,22840.77,2026-11-14
+T01097,Cricket Bat,Sports,Hyderabad,3,2100.76,2026-01-29
+T01098,Mixer Grinder,Home & Kitchen,Pune,1,3086.52,2026-10-23
+T01099,Yoga Mat,Sports,Delhi,2,786.49,2026-01-26
+T01100,Basmati Rice 5kg,Grocery,Hyderabad,5,627.99,2026-11-09
+T01101,Football,Sports,Hyderabad,3,1131.6,2026-08-22
+T01102,Yoga Mat,Sports,Bengaluru,2,834.52,2026-06-03
+T01103,Cookware Set,Home & Kitchen,Pune,13,2476.86,2026-08-07
+T01104,Cricket Bat,Sports,Hyderabad,3,2154.42,2026-03-04
+T01105,Air Fryer,Home & Kitchen,Hyderabad,3,6517.58,2026-04-18
+T01106,T-Shirt,Clothing,Kolkata,12,576.56,2026-11-19
+T01107,Smart Watch,Electronics,Chennai,3,8179.26,2026-05-28
+T01108,Yoga Mat,Sports,Bengaluru,10,780.77,2026-11-16
+T01109,Sneakers,Clothing,Chennai,11,2805.52,2026-09-12
+T01110,Jeans,Clothing,Delhi,4,1837.55,2026-01-01
+T01111,Smart Watch,Electronics,Pune,1,8100.37,2026-04-17
+T01112,Yoga Mat,Sports,Kolkata,6,793.12,2026-06-29
+T01113,T-Shirt,Clothing,Bengaluru,12,608.44,2026-05-25
+T01114,Headphones,Electronics,Pune,9,2450.07,2026-06-15
+T01115,Laptop,Electronics,Hyderabad,2,56022.1,2026-07-22
+T01116,Football,Sports,Mumbai,14,1150.61,2026-03-31
+T01117,Air Fryer,Home & Kitchen,Pune,2,6774.48,2026-08-31
+T01118,Smartphone,Electronics,Pune,3,21959.29,2026-08-24
+T01119,Yoga Mat,Sports,Hyderabad,14,797.0,2026-07-31
+T01120,Tablet,Electronics,Kolkata,3,17638.82,2026-06-11
+T01121,Cricket Bat,Sports,Pune,11,2135.82,2026-06-19
+T01122,Mixer Grinder,Home & Kitchen,Bengaluru,5,3350.28,2026-01-16
+T01123,Tea Pack,Grocery,Kolkata,3,351.2,2026-10-20
+T01124,Basmati Rice 5kg,Grocery,Hyderabad,14,656.19,2026-06-07
+T01125,Mixer Grinder,Home & Kitchen,Mumbai,2,3126.88,2026-09-12
+T01126,Cookware Set,Home & Kitchen,Kolkata,5,2479.07,2026-04-21
+T01127,Microwave Oven,Home & Kitchen,Delhi,1,9131.62,2026-04-14
+T01128,Tea Pack,Grocery,Mumbai,8,333.37,2026-09-14
+T01129,Jacket,Clothing,Bengaluru,12,3648.27,2026-09-26
+T01130,Microwave Oven,Home & Kitchen,Hyderabad,1,9756.01,2026-09-22
+T01131,Jeans,Clothing,Hyderabad,8,1840.42,2026-07-18
+T01132,Cricket Bat,Sports,Hyderabad,15,2090.9,2026-01-23
+T01133,Cricket Bat,Sports,Delhi,15,2163.32,2026-01-24
+T01134,Football,Sports,Pune,1,1127.01,2026-10-23
+T01135,Microwave Oven,Home & Kitchen,Bengaluru,1,9329.84,2026-05-27
+T01136,Yoga Mat,Sports,Bengaluru,11,821.82,2026-03-02
+T01137,Jeans,Clothing,Kolkata,1,1759.25,2026-11-15
+T01138,Cricket Bat,Sports,Bengaluru,6,2135.45,2026-10-09
+T01139,Microwave Oven,Home & Kitchen,Mumbai,2,9921.11,2026-10-21
+T01140,T-Shirt,Clothing,Kolkata,15,588.68,2026-06-23
+T01141,Basmati Rice 5kg,Grocery,Delhi,8,625.95,2026-01-26
+T01142,Basmati Rice 5kg,Grocery,Hyderabad,7,623.1,2026-04-02
+T01143,Football,Sports,Kolkata,12,1114.24,2026-08-17
+T01144,Air Fryer,Home & Kitchen,Delhi,1,6391.02,2026-10-01
+T01145,Tea Pack,Grocery,Delhi,14,337.11,2026-08-28
+T01146,Olive Oil 1L,Grocery,Chennai,12,916.6,2026-08-27
+T01147,Jeans,Clothing,Bengaluru,15,1735.87,2026-11-12
+T01148,Cookware Set,Home & Kitchen,Pune,15,2324.0,2026-06-19
+T01149,Cookware Set,Home & Kitchen,Delhi,2,2397.0,2026-09-01
+T01150,Cookware Set,Home & Kitchen,Pune,3,2390.7,2026-05-25
+T01151,Microwave Oven,Home & Kitchen,Bengaluru,2,9507.55,2026-02-24
+T01152,Football,Sports,Chennai,5,1052.8,2026-09-30
+T01153,Tea Pack,Grocery,Kolkata,10,346.97,2026-05-05
+T01154,Sneakers,Clothing,Pune,6,2767.47,2026-04-17
+T01155,Yoga Mat,Sports,Pune,7,822.75,2026-10-18
+T01156,Microwave Oven,Home & Kitchen,Hyderabad,3,9189.43,2026-02-09
+T01157,Yoga Mat,Sports,Bengaluru,10,769.15,2026-08-26
+T01158,Cricket Bat,Sports,Chennai,3,2270.85,2026-06-07
+T01159,Tablet,Electronics,Bengaluru,3,17295.74,2026-07-14
+T01160,Tea Pack,Grocery,Pune,2,355.61,2026-04-22
+T01161,T-Shirt,Clothing,Chennai,11,615.42,2026-03-18
+T01162,Yoga Mat,Sports,Mumbai,10,791.2,2026-08-17
+T01163,Jacket,Clothing,Chennai,13,3429.91,2026-06-05
+T01164,Mixer Grinder,Home & Kitchen,Chennai,10,3226.47,2026-09-19
+T01165,Jacket,Clothing,Delhi,15,3346.84,2026-10-09
+T01166,Tablet,Electronics,Pune,2,18577.36,2026-02-26
+T01167,Mixer Grinder,Home & Kitchen,Chennai,12,3115.28,2026-10-30
+T01168,Cookware Set,Home & Kitchen,Mumbai,7,2377.45,2026-10-07
+T01169,Sneakers,Clothing,Pune,9,2698.94,2026-07-16
+T01170,Cookware Set,Home & Kitchen,Mumbai,14,2317.02,2026-03-06
+T01171,Laptop,Electronics,Hyderabad,1,55816.14,2026-09-07
+T01172,Basmati Rice 5kg,Grocery,Pune,11,623.0,2026-08-01
+T01173,Tea Pack,Grocery,Mumbai,7,353.66,2026-11-16
+T01174,Tea Pack,Grocery,Chennai,14,347.34,2026-08-19
+T01175,Microwave Oven,Home & Kitchen,Kolkata,3,9201.5,2026-01-04
+T01176,Tea Pack,Grocery,Chennai,9,340.79,2026-05-18
+T01177,Football,Sports,Chennai,1,1085.37,2026-10-18
+T01178,Mixer Grinder,Home & Kitchen,Mumbai,12,3225.69,2026-02-10
+T01179,Yoga Mat,Sports,Kolkata,2,797.19,2026-09-25
+T01180,Smartphone,Electronics,Hyderabad,3,21939.39,2026-02-09
+T01181,Football,Sports,Kolkata,1,1079.37,2026-06-25
+T01182,Smart Watch,Electronics,Hyderabad,2,7963.23,2026-10-21
+T01183,Cookware Set,Home & Kitchen,Bengaluru,13,2364.7,2026-05-31
+T01184,T-Shirt,Clothing,Hyderabad,10,611.7,2026-06-05
+T01185,Yoga Mat,Sports,Mumbai,8,764.91,2026-10-24
+T01186,Cricket Bat,Sports,Delhi,5,2234.39,2026-11-16
+T01187,Cookware Set,Home & Kitchen,Pune,9,2299.8,2026-02-09
+T01188,Air Fryer,Home & Kitchen,Pune,2,6261.15,2026-05-21
+T01189,Mixer Grinder,Home & Kitchen,Kolkata,10,3277.26,2026-03-31
+T01190,Sneakers,Clothing,Pune,3,2763.53,2026-05-14
+T01191,Sneakers,Clothing,Bengaluru,9,2710.63,2026-01-17
+T01192,Smartphone,Electronics,Pune,1,22210.2,2026-09-11
+T01193,Olive Oil 1L,Grocery,Mumbai,8,876.42,2026-11-23
+T01194,Jacket,Clothing,Delhi,5,3344.01,2026-03-01
+T01195,Sneakers,Clothing,Hyderabad,5,2771.65,2026-09-01
+T01196,Cricket Bat,Sports,Chennai,12,2173.56,2026-07-19
+T01197,Microwave Oven,Home & Kitchen,Bengaluru,2,9528.92,2026-01-07
+T01198,Olive Oil 1L,Grocery,Delhi,9,916.06,2026-01-22
+T01199,Football,Sports,Kolkata,14,1083.92,2026-08-10
+T01200,Air Fryer,Home & Kitchen,Hyderabad,1,6350.71,2026-05-11
+T01201,Yoga Mat,Sports,Hyderabad,11,796.89,2026-05-04
+T01202,Cricket Bat,Sports,Bengaluru,11,2204.39,2026-04-03
+T01203,Cricket Bat,Sports,Delhi,14,2238.02,2026-02-04
+T01204,Basmati Rice 5kg,Grocery,Bengaluru,11,651.64,2026-08-17
+T01205,Jacket,Clothing,Kolkata,1,3413.16,2026-01-13
+T01206,Laptop,Electronics,Kolkata,3,57411.78,2026-04-22
+T01207,Laptop,Electronics,Chennai,3,52725.13,2026-03-08
+T01208,Cricket Bat,Sports,Bengaluru,12,2287.12,2026-04-05
+T01209,Cookware Set,Home & Kitchen,Chennai,2,2438.51,2026-11-24
+T01210,Cookware Set,Home & Kitchen,Bengaluru,11,2446.13,2026-06-15
+T01211,T-Shirt,Clothing,Chennai,1,586.64,2026-07-15
+T01212,Mixer Grinder,Home & Kitchen,Mumbai,14,3122.64,2026-05-16
+T01213,Basmati Rice 5kg,Grocery,Kolkata,15,649.46,2026-04-13
+T01214,Basmati Rice 5kg,Grocery,Kolkata,2,659.46,2026-03-15
+T01215,Basmati Rice 5kg,Grocery,Hyderabad,2,657.41,2026-08-15
+T01216,Mixer Grinder,Home & Kitchen,Hyderabad,2,3051.16,2026-10-20
+T01217,Cookware Set,Home & Kitchen,Hyderabad,8,2284.5,2026-03-18
+T01218,Laptop,Electronics,Hyderabad,2,55905.33,2026-03-19
+T01219,Cookware Set,Home & Kitchen,Chennai,9,2417.91,2026-09-09
+T01220,Olive Oil 1L,Grocery,Kolkata,13,930.96,2026-02-05
+T01221,T-Shirt,Clothing,Delhi,12,593.07,2026-09-04
+T01222,Football,Sports,Hyderabad,6,1147.85,2026-06-20
+T01223,Cookware Set,Home & Kitchen,Bengaluru,11,2293.25,2026-02-16
+T01224,Yoga Mat,Sports,Hyderabad,8,766.44,2026-05-29
+T01225,Jeans,Clothing,Bengaluru,7,1809.81,2026-04-08
+T01226,Basmati Rice 5kg,Grocery,Delhi,6,658.49,2026-09-07
+T01227,Tea Pack,Grocery,Delhi,1,339.13,2026-04-09
+T01228,Cricket Bat,Sports,Hyderabad,2,2197.63,2026-10-04
+T01229,Cookware Set,Home & Kitchen,Delhi,14,2408.15,2026-08-19
+T01230,Headphones,Electronics,Chennai,13,2389.01,2026-01-22
+T01231,Smartphone,Electronics,Chennai,3,22675.63,2026-09-25
+T01232,Cricket Bat,Sports,Delhi,4,2253.03,2026-02-06
+T01233,Sneakers,Clothing,Delhi,8,2843.07,2026-11-13
+T01234,Jeans,Clothing,Bengaluru,11,1712.59,2026-01-26
+T01235,Smart Watch,Electronics,Pune,3,8088.98,2026-02-02
+T01236,Laptop,Electronics,Delhi,3,54984.29,2026-04-23
+T01237,Sneakers,Clothing,Bengaluru,14,2754.46,2026-07-25
+T01238,Tablet,Electronics,Pune,2,18082.59,2026-04-20
+T01239,Tablet,Electronics,Bengaluru,1,17412.21,2026-03-03
+T01240,Sneakers,Clothing,Mumbai,6,2707.05,2026-10-11
+T01241,Basmati Rice 5kg,Grocery,Delhi,1,677.67,2026-03-10
+T01242,Yoga Mat,Sports,Delhi,1,822.21,2026-09-07
+T01243,Laptop,Electronics,Bengaluru,1,53236.77,2026-10-31
+T01244,Tea Pack,Grocery,Hyderabad,13,360.76,2026-09-01
+T01245,Jeans,Clothing,Chennai,5,1735.76,2026-09-25
+T01246,Basmati Rice 5kg,Grocery,Kolkata,10,678.48,2026-01-20
+T01247,Sneakers,Clothing,Pune,2,2831.37,2026-11-18
+T01248,Air Fryer,Home & Kitchen,Mumbai,3,6447.21,2026-05-01
+T01249,Tablet,Electronics,Pune,3,18858.22,2026-07-05
+T01250,Football,Sports,Hyderabad,13,1069.12,2026-11-17
+T01251,Jacket,Clothing,Hyderabad,2,3343.57,2026-03-18
+T01252,Olive Oil 1L,Grocery,Delhi,11,870.87,2026-01-23
+T01253,Air Fryer,Home & Kitchen,Kolkata,2,6311.23,2026-06-21
+T01254,Basmati Rice 5kg,Grocery,Mumbai,1,624.29,2026-10-03
+T01255,T-Shirt,Clothing,Mumbai,2,599.1,2026-02-06
+T01256,Tea Pack,Grocery,Hyderabad,7,352.79,2026-04-12
+T01257,Microwave Oven,Home & Kitchen,Delhi,2,9765.03,2026-04-27
+T01258,Sneakers,Clothing,Delhi,7,2903.57,2026-04-23
+T01259,Tea Pack,Grocery,Mumbai,15,349.45,2026-08-12
+T01260,Sneakers,Clothing,Chennai,6,2709.86,2026-03-11
+T01261,Jacket,Clothing,Mumbai,4,3666.44,2026-06-21
+T01262,Tablet,Electronics,Pune,1,17207.37,2026-02-26
+T01263,Olive Oil 1L,Grocery,Mumbai,13,892.64,2026-06-25
+T01264,Microwave Oven,Home & Kitchen,Mumbai,3,9775.07,2026-11-10
+T01265,Football,Sports,Pune,2,1139.05,2026-07-30
+T01266,Yoga Mat,Sports,Chennai,4,828.98,2026-10-30
+T01267,Olive Oil 1L,Grocery,Mumbai,7,856.31,2026-05-07
+T01268,Cookware Set,Home & Kitchen,Mumbai,15,2419.07,2026-10-30
+T01269,Cricket Bat,Sports,Chennai,1,2181.91,2026-01-21
+T01270,,Sports,Pune,7,2183.65,2026-09-03
+T01271,Smart Watch,Electronics,Pune,1,7996.23,2026-10-13
+T01272,Smart Watch,Electronics,Bengaluru,1,8359.95,2026-07-03
+T01273,T-Shirt,Clothing,Mumbai,11,570.96,2026-06-06
+T01274,Tea Pack,Grocery,Chennai,1,358.66,2026-08-21
+T01275,Sneakers,Clothing,Hyderabad,14,2711.78,2026-07-09
+T01276,Tea Pack,Grocery,Delhi,14,354.67,2026-11-18
+T01277,Tea Pack,Grocery,Chennai,1,344.15,2026-06-01
+T01278,Microwave Oven,Home & Kitchen,Bengaluru,1,9773.31,2026-11-14
+T01279,Tablet,Electronics,Delhi,3,18801.58,2026-07-06
+T01280,Smart Watch,Electronics,,3,7892.47,2026-01-21
+T01281,Microwave Oven,Home & Kitchen,Kolkata,3,9640.76,2026-02-04
+T01282,Jeans,Clothing,Delhi,4,1886.63,2026-10-04
+T01283,Tea Pack,Grocery,Pune,10,365.37,2026-04-18
+T01284,Jacket,Clothing,Hyderabad,5,3448.45,2026-09-15
+T01285,Olive Oil 1L,Grocery,Chennai,6,859.9,2026-06-26
+T01286,Tea Pack,Grocery,Hyderabad,2,350.93,2026-08-29
+T01287,Football,Sports,Chennai,15,1135.79,2026-05-30
+T01288,Yoga Mat,Sports,Mumbai,12,823.99,2026-02-03
+T01289,Basmati Rice 5kg,Grocery,Bengaluru,15,622.71,2026-04-02
+T01290,Laptop,Electronics,Chennai,1,53156.21,2026-03-17
+T01291,Jeans,Clothing,Bengaluru,11,1803.72,2026-01-12
+T01292,Tea Pack,Grocery,Bengaluru,3,351.45,2026-08-31
+T01293,Olive Oil 1L,Grocery,Mumbai,1,921.39,2026-05-30
+T01294,Laptop,Electronics,Hyderabad,1,57044.87,2026-09-24
+T01295,Cookware Set,Home & Kitchen,Pune,11,2418.89,2026-11-27
+T01296,Cookware Set,Home & Kitchen,Pune,12,2422.41,2026-09-29
+T01297,Yoga Mat,Sports,Pune,10,796.64,2026-03-09
+T01298,Microwave Oven,Home & Kitchen,Bengaluru,1,9774.8,2026-09-05
+T01299,Mixer Grinder,Home & Kitchen,Mumbai,5,3087.47,2026-08-22
+T01300,Cricket Bat,Sports,Mumbai,5,2246.6,2026-04-04
+T01301,Jeans,Clothing,Kolkata,1,1752.82,2026-06-12
+T01302,Sneakers,Clothing,Kolkata,3,2732.91,2026-04-16
+T01303,Headphones,Electronics,Chennai,3,2619.51,2026-07-10
+T01304,Cricket Bat,Sports,Chennai,2,2207.4,2026-01-13
+T01305,Basmati Rice 5kg,Grocery,Mumbai,15,679.11,2026-06-13
+T01306,Tablet,Electronics,Chennai,2,18856.08,2026-06-01
+T01307,Microwave Oven,Home & Kitchen,Bengaluru,3,9784.6,2026-08-15
+T01308,Smart Watch,Electronics,Delhi,1,8320.14,2026-10-10
+T01309,Mixer Grinder,Home & Kitchen,Chennai,14,3168.52,2026-04-23
+T01310,Mixer Grinder,Home & Kitchen,Mumbai,10,3144.44,2026-11-25
+T01311,Football,Sports,Mumbai,15,1069.44,2026-05-23
+T01312,Laptop,Electronics,Kolkata,2,55211.27,2026-02-14
+T01313,Basmati Rice 5kg,Grocery,Kolkata,10,649.38,2026-11-06
+T01314,Headphones,Electronics,Bengaluru,12,2474.39,2026-08-07
+T01315,Olive Oil 1L,Grocery,Bengaluru,6,856.1,2026-06-29
+T01316,Tea Pack,Grocery,Hyderabad,12,335.57,2026-08-16
+T01317,Olive Oil 1L,Grocery,Hyderabad,13,880.98,2026-08-06
+T01318,Basmati Rice 5kg,Grocery,Mumbai,10,671.81,2026-02-14
+T01319,Jacket,Clothing,Bengaluru,14,3491.11,2026-09-26
+T01320,Tablet,Electronics,Chennai,1,18461.01,2026-01-04
+T01321,Cookware Set,Home & Kitchen,Pune,8,2321.97,2026-10-18
+T01322,Jeans,Clothing,Kolkata,7,1743.48,2026-05-29
+T01323,Basmati Rice 5kg,Grocery,Bengaluru,5,670.98,2026-10-27
+T01324,Tea Pack,Grocery,Pune,4,358.39,2026-01-14
+T01325,Smartphone,Electronics,Chennai,3,21477.89,2026-11-22
+T01326,Headphones,Electronics,Mumbai,8,2479.29,2026-11-27
+T01327,Laptop,Electronics,Kolkata,2,56455.95,2026-02-04
+T01328,Cookware Set,Home & Kitchen,Hyderabad,14,2415.74,2026-05-13
+T01329,Tea Pack,Grocery,Hyderabad,6,361.14,2026-09-20
+T01330,Cricket Bat,Sports,Delhi,3,2275.96,2026-10-25
+T01331,Jacket,Clothing,Bengaluru,12,3486.37,2026-03-11
+T01332,T-Shirt,Clothing,Bengaluru,7,586.36,2026-11-22
+T01333,Headphones,Electronics,Kolkata,11,2447.92,2026-02-09
+T01334,Jeans,Clothing,Kolkata,10,1847.64,2026-03-27
+T01335,Air Fryer,Home & Kitchen,Bengaluru,3,6712.43,2026-06-04
+T01336,Mixer Grinder,Home & Kitchen,Delhi,6,3211.01,2026-03-15
+T01337,Jacket,Clothing,Bengaluru,8,3455.55,2026-07-30
+T01338,T-Shirt,Clothing,Pune,9,583.07,2026-04-24
+T01339,T-Shirt,Clothing,Delhi,15,595.04,2026-02-09
+T01340,T-Shirt,Clothing,Mumbai,5,598.77,2026-07-05
+T01341,Tea Pack,Grocery,Hyderabad,6,350.81,2026-03-30
+T01342,Mixer Grinder,Home & Kitchen,Mumbai,2,3278.23,2026-04-24
+T01343,Jeans,Clothing,Delhi,4,1765.34,2026-03-08
+T01344,Tea Pack,Grocery,Delhi,2,359.21,2026-02-09
+T01345,Olive Oil 1L,Grocery,Pune,2,858.83,2026-01-17
+T01346,Football,Sports,Delhi,2,1051.52,2026-05-10
+T01347,Headphones,Electronics,Pune,13,2541.9,2026-02-19
+T01348,Tablet,Electronics,Hyderabad,1,17469.72,2026-04-05
+T01349,Mixer Grinder,Home & Kitchen,Kolkata,14,3069.05,2026-05-23
+T01350,Air Fryer,Home & Kitchen,Mumbai,3,6279.36,2026-11-10
+T01351,Football,Sports,Pune,14,1052.52,2026-10-24
+T01352,Tablet,Electronics,Mumbai,1,17490.6,2026-05-25
+T01353,Cricket Bat,Sports,Kolkata,2,2304.19,2026-04-20
+T01354,Olive Oil 1L,Grocery,Hyderabad,3,917.83,2026-08-14
+T01355,Smartphone,Electronics,Mumbai,2,22736.43,2026-08-06
+T01356,Cricket Bat,Sports,Delhi,13,2179.67,2026-06-10
+T01357,Basmati Rice 5kg,Grocery,Hyderabad,8,651.28,2026-07-04
+T01358,Mixer Grinder,Home & Kitchen,Chennai,8,3066.32,2026-03-01
+T01359,Cookware Set,Home & Kitchen,Mumbai,5,2424.09,2026-08-16
+T01360,Yoga Mat,Sports,Mumbai,14,783.25,2026-08-08
+T01361,Smart Watch,Electronics,Delhi,2,8351.27,2026-04-02
+T01362,Tea Pack,Grocery,Hyderabad,8,336.18,2026-09-25
+T01363,Laptop,Electronics,Delhi,2,53038.52,2026-10-30
+T01364,T-Shirt,Clothing,Mumbai,4,591.82,2026-06-23
+T01365,Yoga Mat,Sports,Hyderabad,14,769.82,2026-08-06
+T01366,Olive Oil 1L,Grocery,Kolkata,13,923.83,2026-10-25
+T01367,Cookware Set,Home & Kitchen,Chennai,11,2365.46,2026-11-05
+T01368,Tea Pack,Grocery,Delhi,13,342.26,2026-08-21
+T01369,Headphones,Electronics,Mumbai,4,2497.34,2026-11-18
+T01370,Laptop,Electronics,Hyderabad,1,56307.89,2026-09-13
+T01371,Smartphone,Electronics,Mumbai,3,21741.79,2026-06-17
+T01372,Mixer Grinder,Home & Kitchen,Pune,11,3283.25,2026-09-24
+T01373,Olive Oil 1L,Grocery,Chennai,11,873.17,2026-09-12
+T01374,Yoga Mat,Sports,Kolkata,13,803.4,2026-10-04
+T01375,Laptop,Electronics,Chennai,1,57698.91,2026-07-16
+T01376,Cookware Set,Home & Kitchen,Mumbai,1,2386.21,2026-01-17
+T01377,Football,Sports,Chennai,5,1139.64,2026-03-26
+T01378,Basmati Rice 5kg,Grocery,Pune,7,637.81,2026-09-07
+T01379,Tablet,Electronics,Hyderabad,3,18315.04,2026-10-11
+T01380,Football,Sports,Kolkata,9,1096.68,2026-03-22
+T01381,Smart Watch,Electronics,Kolkata,3,7810.71,2026-07-13
+T01382,Air Fryer,Home & Kitchen,Delhi,1,6383.31,2026-10-30
+T01383,Jacket,Clothing,Delhi,12,3447.11,2026-10-26
+T01384,Cookware Set,Home & Kitchen,Chennai,6,2303.36,2026-07-02
+T01385,Mixer Grinder,Home & Kitchen,Hyderabad,4,3251.6,2026-05-01
+T01386,Mixer Grinder,Home & Kitchen,Delhi,2,3331.32,2026-06-06
+T01387,Microwave Oven,Home & Kitchen,Chennai,2,9043.73,2026-01-20
+T01388,Tea Pack,Grocery,Delhi,7,350.52,2026-05-17
+T01389,Tea Pack,Grocery,Kolkata,6,333.28,2026-07-13
+T01390,Olive Oil 1L,Grocery,Delhi,13,906.53,2026-09-08
+T01391,Jacket,Clothing,Mumbai,13,3498.86,2026-06-23
+T01392,Yoga Mat,Sports,Chennai,7,789.07,2026-04-14
+T01393,Tablet,Electronics,Bengaluru,2,17485.34,2026-01-25
+T01394,Yoga Mat,Sports,Hyderabad,10,,2026-02-17
+T01395,Cricket Bat,Sports,Kolkata,5,2220.21,2026-02-04
+T01396,Yoga Mat,Sports,Hyderabad,6,794.17,2026-02-09
+T01397,Air Fryer,Home & Kitchen,Mumbai,3,6456.39,2026-06-10
+T01398,Olive Oil 1L,Grocery,Hyderabad,9,877.61,2026-08-21
+T01399,Cricket Bat,Sports,Pune,11,2283.8,2026-09-22
+T01400,Sneakers,Clothing,Bengaluru,14,2719.63,2026-08-28
+T01401,Football,Sports,Kolkata,15,1138.81,2026-08-11
+T01402,Tablet,Electronics,Mumbai,2,17461.17,2026-03-17
+T01403,Jacket,Clothing,Pune,7,3620.44,2026-06-13
+T01404,Smartphone,Electronics,Hyderabad,2,22761.13,2026-05-27
+T01405,Jacket,Clothing,Mumbai,4,3565.4,2026-07-27
+T01406,Smartphone,Electronics,Chennai,1,21322.22,2026-06-08
+T01407,Tea Pack,Grocery,Mumbai,7,367.2,2026-01-19
+T01408,Jacket,Clothing,Hyderabad,5,3372.75,2026-05-23
+T01409,Cricket Bat,Sports,Pune,1,2231.74,2026-09-06
+T01410,Laptop,Electronics,Kolkata,1,56977.71,2026-06-10
+T01411,Mixer Grinder,Home & Kitchen,Hyderabad,7,3328.18,2026-07-06
+T01412,Smart Watch,Electronics,Mumbai,3,8354.53,2026-03-13
+T01413,Tablet,Electronics,Hyderabad,1,18422.06,2026-09-25
+T01414,Football,Sports,Mumbai,15,1072.7,2026-02-16
+T01415,Cricket Bat,Sports,Pune,6,2260.1,2026-06-18
+T01416,Football,Sports,Chennai,12,1087.89,2026-05-01
+T01417,Jeans,Clothing,Chennai,4,1729.23,2026-05-21
+T01418,Olive Oil 1L,Grocery,Kolkata,1,932.66,2026-09-09
+T01419,Mixer Grinder,Home & Kitchen,Hyderabad,7,3141.28,2026-09-01
+T01420,Jacket,Clothing,Bengaluru,15,3632.8,2026-03-16
+T01421,Tea Pack,Grocery,Hyderabad,5,345.37,2026-01-11
+T01422,Cricket Bat,Sports,Hyderabad,11,2275.12,2026-01-28
+T01423,Jacket,Clothing,Hyderabad,5,3518.45,2026-11-24
+T01424,Mixer Grinder,Home & Kitchen,Chennai,4,3211.17,2026-08-15
+T01425,Smart Watch,Electronics,Delhi,2,8342.01,2026-06-04
+T01426,Jacket,Clothing,Chennai,15,3398.64,2026-03-24
+T01427,Cookware Set,Home & Kitchen,Pune,5,2469.44,2026-02-11
+T01428,Olive Oil 1L,Grocery,Hyderabad,15,921.32,2026-06-20
+T01429,Basmati Rice 5kg,Grocery,Kolkata,12,671.09,2026-05-14
+T01430,Headphones,Electronics,Hyderabad,12,2480.22,2026-10-08
+T01431,Cookware Set,Home & Kitchen,Hyderabad,13,2446.85,2026-01-27
+T01432,Sneakers,Clothing,Chennai,3,2881.49,2026-01-02
+T01433,Jacket,Clothing,Mumbai,2,3434.8,2026-02-26
+T01434,Jeans,Clothing,Pune,11,1862.45,2026-07-30
+T01435,Cookware Set,Home & Kitchen,Bengaluru,12,2394.81,2026-03-10
+T01436,Jacket,Clothing,Chennai,4,3604.84,2026-02-13
+T01437,Microwave Oven,Home & Kitchen,Mumbai,2,9398.82,2026-10-20
+T01438,Laptop,Electronics,Hyderabad,3,57327.12,2026-11-10
+T01439,T-Shirt,Clothing,Hyderabad,4,628.45,2026-05-15
+T01440,T-Shirt,Clothing,Bengaluru,7,594.06,2026-11-04
+T01441,T-Shirt,Clothing,Delhi,3,627.48,2026-10-18
+T01442,Tablet,Electronics,Delhi,2,17883.29,2026-09-11
+T01443,Jeans,Clothing,Bengaluru,14,1744.3,2026-05-17
+T01444,Olive Oil 1L,Grocery,Kolkata,14,866.72,2026-04-16
+T01445,Jacket,Clothing,Mumbai,4,3579.35,2026-08-03
+T01446,Basmati Rice 5kg,Grocery,Kolkata,5,619.37,2026-05-01
+T01447,Basmati Rice 5kg,Grocery,Delhi,11,641.53,2026-08-23
+T01448,Smart Watch,Electronics,Hyderabad,2,7706.56,2026-07-23
+T01449,Sneakers,Clothing,Bengaluru,12,2858.37,2026-11-02
+T01450,Laptop,Electronics,Mumbai,1,55313.5,2026-06-20
+T01451,Olive Oil 1L,Grocery,Hyderabad,11,944.71,2026-11-03
+T01452,Laptop,Electronics,Bengaluru,3,53645.11,2026-07-15
+T01453,Tea Pack,Grocery,Delhi,15,345.48,2026-10-14
+T01454,Cricket Bat,Sports,Bengaluru,9,2147.26,2026-09-10
+T01455,Basmati Rice 5kg,Grocery,Chennai,12,623.33,2026-09-29
+T01456,Jacket,Clothing,Chennai,1,3365.89,2026-03-07
+T01457,Air Fryer,Home & Kitchen,Kolkata,2,6777.05,2026-05-15
+T01458,Air Fryer,Home & Kitchen,Hyderabad,1,6458.25,2026-06-11
+T01459,Basmati Rice 5kg,Grocery,Pune,15,653.62,2026-11-22
+T01460,Basmati Rice 5kg,Grocery,Mumbai,1,629.78,2026-04-28
+T01461,Smart Watch,Electronics,Chennai,3,7808.18,2026-08-28
+T01462,Smart Watch,Electronics,Chennai,2,7632.63,2026-10-15
+T01463,Olive Oil 1L,Grocery,Delhi,12,865.12,2026-03-17
+T01464,Mixer Grinder,Home & Kitchen,Pune,5,3105.19,2026-04-03
+T01465,Jacket,Clothing,Mumbai,11,3522.14,2026-10-27
+T01466,Cricket Bat,Sports,Chennai,10,2205.72,2026-04-03
+T01467,Smartphone,Electronics,Bengaluru,3,22590.16,2026-02-18
+T01468,Headphones,Electronics,Chennai,11,2545.33,2026-03-04
+T01469,Mixer Grinder,Home & Kitchen,Delhi,3,3307.83,2026-01-15
+T01470,Tea Pack,Grocery,Bengaluru,8,355.58,2026-11-18
+T01471,Football,Sports,Chennai,1,1045.64,2026-11-15
+T01472,Microwave Oven,Home & Kitchen,Bengaluru,1,9225.8,2026-11-26
+T01473,Mixer Grinder,Home & Kitchen,Chennai,9,3278.02,2026-11-05
+T01474,Smart Watch,Electronics,Delhi,1,7804.13,2026-07-24
+T01475,Smartphone,Electronics,Hyderabad,2,21258.47,2026-05-26
+T01476,T-Shirt,Clothing,Hyderabad,13,587.91,2026-08-10
+T01477,Microwave Oven,Home & Kitchen,Kolkata,1,9366.09,2026-07-08
+T01478,Sneakers,Clothing,Bengaluru,7,2784.72,2026-09-01
+T01479,Football,Sports,Pune,13,1091.54,2026-08-05
+T01480,Microwave Oven,Home & Kitchen,Delhi,2,9437.4,2026-02-17
+T01481,Yoga Mat,Sports,Hyderabad,11,837.86,2026-04-25
+T01482,Sneakers,Clothing,Delhi,11,2807.64,2026-09-26
+T01483,Cookware Set,Home & Kitchen,Bengaluru,15,2384.97,2026-09-02
+T01484,Jeans,Clothing,Kolkata,5,1833.18,2026-05-08
+T01485,Olive Oil 1L,Grocery,Delhi,9,906.17,2026-02-09
+T01486,Cricket Bat,Sports,Chennai,7,2202.34,2026-02-18
+T01487,Yoga Mat,Sports,Pune,10,788.44,2026-02-11
+T01488,Cricket Bat,Sports,Mumbai,11,2115.07,2026-08-25
+T01489,Sneakers,Clothing,Bengaluru,7,2672.67,2026-06-02
+T01490,Football,Sports,Kolkata,11,1095.05,2026-08-19
+T01491,Air Fryer,Home & Kitchen,Mumbai,1,6803.37,2026-04-19
+T01492,Tablet,Electronics,Chennai,3,17566.77,2026-02-24
+T01493,Cricket Bat,Sports,Mumbai,2,2091.29,2026-01-07
+T01494,Olive Oil 1L,Grocery,Hyderabad,14,917.26,2026-11-05
+T01495,Olive Oil 1L,Grocery,Hyderabad,10,910.66,2026-07-04
+T01496,Olive Oil 1L,Grocery,Mumbai,3,862.89,2026-01-08
+T01497,Laptop,Electronics,Mumbai,1,56078.18,2026-01-14
+T01498,Tea Pack,Grocery,Pune,4,337.58,2026-08-12
+T01499,Cricket Bat,Sports,Mumbai,13,2108.94,2026-08-26
+T01500,Olive Oil 1L,Grocery,Hyderabad,3,856.96,2026-03-20
+T01501,Olive Oil 1L,Grocery,Kolkata,14,897.43,2026-08-19
+T01502,Jeans,Clothing,Delhi,14,1763.07,2026-07-20
+T01503,Mixer Grinder,Home & Kitchen,Chennai,14,3072.85,2026-08-10
+T01504,Tea Pack,Grocery,Bengaluru,12,352.75,2026-10-11
+T01505,Smart Watch,Electronics,Hyderabad,3,7919.74,2026-10-30
+T01506,Football,Sports,Mumbai,14,1144.56,2026-09-07
+T01507,Tablet,Electronics,Kolkata,3,17134.24,2026-06-11
+T01508,Headphones,Electronics,Delhi,7,2598.22,2026-08-31
+T01509,Tea Pack,Grocery,Hyderabad,6,365.36,2026-08-18
+T01510,Basmati Rice 5kg,Grocery,Chennai,12,627.99,2026-04-09
+T01511,Cookware Set,Home & Kitchen,Hyderabad,4,2335.7,2026-10-28
+T01512,Cookware Set,Home & Kitchen,Chennai,5,2311.48,2026-07-19
+T01513,Cookware Set,Home & Kitchen,Kolkata,14,2471.94,2026-03-24
+T01514,Jacket,Clothing,Mumbai,2,3566.74,2026-09-05
+T01515,Jeans,Clothing,Pune,8,1738.14,2026-02-21
+T01516,Olive Oil 1L,Grocery,Delhi,4,882.33,2026-10-13
+T01517,Headphones,Electronics,Mumbai,6,2595.23,2026-03-23
+T01518,Cricket Bat,Sports,Delhi,6,2267.5,2026-08-09
+T01519,Cricket Bat,Sports,Bengaluru,4,2116.55,2026-09-07
+T01520,Air Fryer,Home & Kitchen,Mumbai,3,6675.09,2026-05-17
+T01521,Football,Sports,Chennai,12,1118.64,2026-01-26
+T01522,Basmati Rice 5kg,Grocery,Kolkata,13,680.85,2026-11-09
+T01523,Tablet,Electronics,Hyderabad,1,17175.54,2026-03-27
+T01524,Smartphone,Electronics,Hyderabad,1,22904.17,2026-05-30
+T01525,Tea Pack,Grocery,Mumbai,14,349.94,2026-02-20
+T01526,Air Fryer,Home & Kitchen,Chennai,1,6707.45,2026-04-14
+T01527,Basmati Rice 5kg,Grocery,Bengaluru,13,633.45,2026-08-31
+T01528,Microwave Oven,Home & Kitchen,Bengaluru,2,9105.97,2026-08-01
+T01529,Jeans,Clothing,Pune,9,1845.58,2026-08-04
+T01530,Jeans,Clothing,Chennai,7,1854.32,2026-07-29
+T01531,Football,Sports,Mumbai,1,1084.8,2026-08-15
+T01532,Tablet,Electronics,Bengaluru,1,18798.56,2026-06-23
+T01533,Basmati Rice 5kg,Grocery,Hyderabad,7,645.71,2026-01-19
+T01534,T-Shirt,Clothing,Bengaluru,12,628.66,2026-09-24
+T01535,Olive Oil 1L,Grocery,Pune,12,934.72,2026-10-11
+T01536,Air Fryer,Home & Kitchen,Kolkata,1,6766.0,2026-05-24
+T01537,Cricket Bat,Sports,Mumbai,8,2244.06,2026-11-26
+T01538,Football,Sports,Hyderabad,11,1131.72,2026-08-15
+T01539,Cookware Set,Home & Kitchen,Delhi,15,2466.1,2026-06-04
+T01540,Tablet,Electronics,Kolkata,3,17702.09,2026-03-06
+T01541,Yoga Mat,Sports,Bengaluru,9,777.1,2026-10-10
+T01542,Yoga Mat,Sports,Delhi,3,820.56,2026-01-12
+T01543,Football,Sports,Hyderabad,14,1073.46,2026-06-05
+T01544,Tea Pack,Grocery,Bengaluru,1,336.37,2026-07-10
+T01545,Yoga Mat,Sports,Chennai,13,769.91,2026-03-05
+T01546,Mixer Grinder,Home & Kitchen,Kolkata,4,3185.01,2026-10-25
+T01547,Football,Sports,Hyderabad,5,1070.72,2026-05-26
+T01548,Football,Sports,Hyderabad,7,1060.4,2026-09-24
+T01549,T-Shirt,Clothing,Pune,10,589.67,2026-04-09
+T01550,Cookware Set,Home & Kitchen,Pune,12,2303.52,2026-08-06
+T01551,Basmati Rice 5kg,Grocery,Chennai,7,623.5,2026-03-08
+T01552,Sneakers,Clothing,Chennai,11,2681.86,2026-09-27
+T01553,Football,Sports,Kolkata,7,1102.08,2026-05-16
+T01554,Tea Pack,Grocery,Hyderabad,8,347.32,2026-09-08
+T01555,Basmati Rice 5kg,Grocery,Hyderabad,3,626.88,2026-09-06
+T01556,Basmati Rice 5kg,Grocery,Delhi,9,680.42,2026-09-28
+T01557,Sneakers,Clothing,Kolkata,12,2792.54,2026-03-22
+T01558,Mixer Grinder,Home & Kitchen,Delhi,7,3232.51,2026-02-26
+T01559,Air Fryer,Home & Kitchen,Bengaluru,1,6201.18,2026-03-02
+T01560,Air Fryer,Home & Kitchen,Pune,2,6372.12,2026-01-15
+T01561,Jeans,Clothing,Bengaluru,7,1851.08,2026-01-25
+T01562,Microwave Oven,Home & Kitchen,Delhi,3,9198.92,2026-09-08
+T01563,Tablet,Electronics,Chennai,1,17727.57,2026-08-02
+T01564,Yoga Mat,Sports,Pune,15,805.26,2026-06-22
+T01565,Olive Oil 1L,Grocery,Mumbai,14,930.1,2026-11-07
+T01566,Sneakers,Clothing,Mumbai,11,2873.27,2026-08-18
+T01567,Mixer Grinder,Home & Kitchen,Chennai,11,3295.94,2026-11-16
+T01568,Basmati Rice 5kg,Grocery,Delhi,6,676.02,2026-10-04
+T01569,Tea Pack,Grocery,Hyderabad,2,342.21,2026-03-26
+T01570,Tablet,Electronics,Kolkata,3,18234.2,2026-06-08
+T01571,Tablet,Electronics,Kolkata,3,17253.27,2026-10-05
+T01572,Tablet,Electronics,Delhi,2,18039.16,2026-09-15
+T01573,Tablet,Electronics,Pune,1,17423.54,2026-05-21
+T01574,Jeans,Clothing,Chennai,14,1859.34,2026-10-24
+T01575,Tablet,Electronics,Delhi,2,18192.34,2026-10-29
+T01576,Basmati Rice 5kg,Grocery,Delhi,3,639.6,2026-08-01
+T01577,Yoga Mat,Sports,Delhi,2,790.56,2026-02-28
+T01578,Cricket Bat,Sports,Pune,3,2152.78,2026-05-11
+T01579,Smartphone,Electronics,Delhi,2,21574.95,2026-03-28
+T01580,Yoga Mat,Sports,Bengaluru,12,774.52,2026-01-30
+T01581,Basmati Rice 5kg,Grocery,Bengaluru,7,638.3,2026-06-15
+T01582,Basmati Rice 5kg,Grocery,Kolkata,4,620.87,2026-11-02
+T01583,Sneakers,Clothing,Delhi,9,2802.41,2026-07-17
+T01584,Mixer Grinder,Home & Kitchen,Delhi,9,3141.87,2026-07-28
+T01585,Basmati Rice 5kg,Grocery,Bengaluru,4,643.99,2026-01-10
+T01586,Football,Sports,Hyderabad,4,1119.26,2026-10-12
+T01587,Jacket,Clothing,Pune,8,3523.89,2026-02-12
+T01588,Cricket Bat,Sports,Kolkata,3,2262.23,2026-07-11
+T01589,Jeans,Clothing,Chennai,7,1806.76,2026-10-12
+T01590,Laptop,Electronics,Hyderabad,3,56719.54,2026-05-29
+T01591,T-Shirt,Clothing,Bengaluru,15,573.61,2026-09-04
+T01592,Yoga Mat,Sports,Pune,7,827.16,2026-06-29
+T01593,Jacket,Clothing,Kolkata,12,3340.92,2026-10-01
+T01594,Headphones,Electronics,Pune,12,2397.43,2026-03-04
+T01595,Jacket,Clothing,Kolkata,4,3632.4,2026-11-09
+T01596,Air Fryer,Home & Kitchen,Bengaluru,3,6587.86,2026-08-20
+T01597,Jacket,Clothing,Bengaluru,8,3444.57,2026-11-03
+T01598,Smartphone,Electronics,Chennai,1,22322.18,2026-11-08
+T01599,Laptop,Electronics,Hyderabad,2,55949.89,2026-10-12
+T01600,Olive Oil 1L,Grocery,Kolkata,13,903.43,2026-02-09
+T01601,Smart Watch,Electronics,Pune,2,8137.8,2026-07-12
+T01602,Yoga Mat,Sports,Delhi,14,790.94,2026-01-05
+T01603,Olive Oil 1L,Grocery,Mumbai,8,939.26,2026-01-05
+T01604,Headphones,Electronics,Mumbai,12,2545.14,2026-07-03
+T01605,Tablet,Electronics,Mumbai,3,18225.43,2026-04-24
+T01606,Olive Oil 1L,Grocery,Mumbai,8,858.31,2026-11-07
+T01607,Smartphone,Electronics,Delhi,3,23065.38,2026-07-22
+T01608,Cookware Set,Home & Kitchen,Hyderabad,4,2320.91,2026-10-17
+T01609,Football,Sports,Hyderabad,10,1064.31,2026-03-07
+T01610,Smartphone,Electronics,Kolkata,3,21471.17,2026-04-27
+T01611,Microwave Oven,Home & Kitchen,Kolkata,1,9830.28,2026-09-30
+T01612,Cookware Set,Home & Kitchen,Hyderabad,7,2280.47,2026-11-25
+T01613,Headphones,Electronics,Delhi,7,2483.14,2026-05-21
+T01614,Yoga Mat,Sports,Hyderabad,9,799.65,2026-01-23
+T01615,T-Shirt,Clothing,Chennai,7,586.68,2026-09-30
+T01616,Mixer Grinder,Home & Kitchen,Kolkata,6,3165.39,2026-02-11
+T01617,Smartphone,Electronics,Mumbai,2,23051.81,2026-02-08
+T01618,Jeans,Clothing,Hyderabad,2,1769.26,2026-11-17
+T01619,Laptop,Electronics,Pune,1,54889.82,2026-10-31
+T01620,Air Fryer,Home & Kitchen,Bengaluru,2,6335.65,2026-05-03
+T01621,Headphones,Electronics,Pune,4,2504.92,2026-02-07
+T01622,Football,Sports,Chennai,2,1093.24,2026-11-17
+T01623,Cricket Bat,Sports,Chennai,1,2108.82,2026-01-18
+T01624,Mixer Grinder,Home & Kitchen,Delhi,1,3290.45,2026-08-15
+T01625,Cookware Set,Home & Kitchen,Kolkata,11,2295.79,2026-01-29
+T01626,Headphones,Electronics,Kolkata,7,2587.48,2026-02-19
+T01627,Basmati Rice 5kg,Grocery,Delhi,13,673.7,2026-11-16
+T01628,Olive Oil 1L,Grocery,Kolkata,7,896.78,2026-11-14
+T01629,Headphones,Electronics,Chennai,11,2537.73,2026-01-14
+T01630,Yoga Mat,Sports,Delhi,2,807.03,2026-02-22
+T01631,Football,Sports,Kolkata,13,1052.43,2026-04-10
+T01632,Jacket,Clothing,Chennai,8,3449.39,2026-11-14
+T01633,Jeans,Clothing,Mumbai,1,1734.78,2026-01-31
+T01634,Cookware Set,Home & Kitchen,Bengaluru,11,2403.15,2026-07-03
+T01635,Football,Sports,Bengaluru,3,1130.3,2026-08-29
+T01636,Yoga Mat,Sports,Kolkata,1,783.29,2026-09-23
+T01637,T-Shirt,Clothing,Pune,14,584.24,2026-10-14
+T01638,Smart Watch,Electronics,Mumbai,1,7875.05,2026-11-24
+T01639,Headphones,Electronics,Kolkata,8,2422.34,2026-08-28
+T01640,Air Fryer,Home & Kitchen,Mumbai,2,6575.47,2026-06-18
+T01641,Smart Watch,Electronics,Mumbai,1,8300.88,2026-09-11
+T01642,Smartphone,Electronics,Mumbai,2,22425.09,2026-11-16
+T01643,Sneakers,Clothing,Pune,14,2865.68,2026-06-19
+T01644,Basmati Rice 5kg,Grocery,Bengaluru,14,643.52,2026-01-04
+T01645,Laptop,Electronics,Mumbai,3,54218.38,2026-02-28
+T01646,Cookware Set,Home & Kitchen,Delhi,10,2326.66,2026-07-04
+T01647,Smartphone,Electronics,Bengaluru,1,21335.21,2026-04-23
+T01648,Jacket,Clothing,Mumbai,4,3621.64,2026-04-02
+T01649,Smartphone,Electronics,Pune,1,22754.34,2026-01-11
+T01650,Sneakers,Clothing,Bengaluru,15,2843.36,2026-02-26
+T01651,Jacket,Clothing,Hyderabad,6,3484.67,2026-07-10
+T01652,Sneakers,Clothing,Mumbai,2,2905.95,2026-03-02
+T01653,Jeans,Clothing,Bengaluru,7,1744.5,2026-07-11
+T01654,Yoga Mat,Sports,Pune,4,838.16,2026-01-24
+T01655,Football,Sports,Pune,9,1065.8,2026-05-31
+T01656,Jacket,Clothing,Pune,11,3411.51,2026-05-24
+T01657,Sneakers,Clothing,Pune,2,2718.59,2026-08-29
+T01658,Cricket Bat,Sports,Pune,7,2126.84,2026-11-27
+T01659,Yoga Mat,Sports,Bengaluru,8,799.89,2026-04-02
+T01660,Cookware Set,Home & Kitchen,Bengaluru,8,2451.76,2026-08-31
+T01661,Yoga Mat,Sports,Hyderabad,13,811.05,2026-10-26
+T01662,Smartphone,Electronics,Pune,1,21382.96,2026-08-20
+T01663,Sneakers,Clothing,Kolkata,7,2721.21,2026-07-13
+T01664,Jacket,Clothing,Pune,2,3414.09,2026-03-10
+T01665,Headphones,Electronics,Kolkata,6,2486.13,2026-04-28
+T01666,Smart Watch,Electronics,Chennai,2,8009.81,2026-08-07
+T01667,Olive Oil 1L,Grocery,Bengaluru,13,891.81,2026-09-12
+T01668,Cookware Set,Home & Kitchen,Bengaluru,8,2285.93,2026-04-30
+T01669,Headphones,Electronics,Kolkata,5,2600.37,2026-09-14
+T01670,Football,Sports,Delhi,5,1053.6,2026-04-27
+T01671,Laptop,Electronics,Bengaluru,3,54231.3,2026-04-13
+T01672,Jacket,Clothing,Mumbai,12,3412.51,2026-05-21
+T01673,Cricket Bat,Sports,Bengaluru,13,2309.65,2026-10-06
+T01674,Headphones,Electronics,Chennai,6,2445.46,2026-07-26
+T01675,Football,Sports,Pune,11,1046.31,2026-09-20
+T01676,Sneakers,Clothing,Chennai,12,2723.72,2026-04-18
+T01677,Sneakers,Clothing,Pune,8,2862.3,2026-06-24
+T01678,Headphones,Electronics,Mumbai,7,2586.45,2026-08-02
+T01679,Olive Oil 1L,Grocery,Mumbai,1,931.76,2026-07-11
+T01680,Cricket Bat,Sports,Chennai,12,2157.23,2026-01-05
+T01681,Air Fryer,Home & Kitchen,Pune,2,6321.57,2026-07-26
+T01682,Yoga Mat,Sports,Pune,1,786.09,2026-10-18
+T01683,Smartphone,Electronics,Hyderabad,2,21238.12,2026-10-18
+T01684,Football,Sports,Mumbai,7,1108.13,2026-07-15
+T01685,Basmati Rice 5kg,Grocery,Delhi,4,652.24,2026-09-01
+T01686,Cookware Set,Home & Kitchen,Mumbai,5,2433.36,2026-02-17
+T01687,Tablet,Electronics,Chennai,3,17419.74,2026-11-05
+T01688,Smartphone,Electronics,Mumbai,2,21337.8,2026-05-26
+T01689,Jacket,Clothing,Delhi,2,3555.85,2026-08-21
+T01690,Mixer Grinder,Home & Kitchen,Chennai,14,3094.98,2026-07-30
+T01691,T-Shirt,Clothing,Hyderabad,7,577.75,2026-09-02
+T01692,Smart Watch,Electronics,Pune,1,8364.08,2026-03-08
+T01693,Jacket,Clothing,Mumbai,12,3476.27,2026-09-01
+T01694,Football,Sports,Kolkata,10,1148.31,2026-04-14
+T01695,Olive Oil 1L,Grocery,Delhi,3,873.15,2026-08-17
+T01696,Tea Pack,Grocery,Kolkata,9,360.76,2026-06-18
+T01697,Olive Oil 1L,Grocery,Bengaluru,1,896.64,2026-02-16
+T01698,Olive Oil 1L,Grocery,Chennai,12,918.03,2026-06-02
+T01699,Cricket Bat,Sports,Hyderabad,3,2181.31,2026-11-13
+T01700,Olive Oil 1L,Grocery,Hyderabad,11,889.62,2026-04-04
+T01701,Cricket Bat,Sports,Pune,1,2176.58,2026-05-03
+T01702,Jacket,Clothing,Hyderabad,9,3633.89,2026-05-30
+T01703,Smartphone,Electronics,Delhi,2,22899.22,2026-10-11
+T01704,Mixer Grinder,Home & Kitchen,Chennai,9,3281.73,2026-06-16
+T01705,Basmati Rice 5kg,Grocery,Chennai,9,633.93,2026-01-23
+T01706,Laptop,Electronics,Chennai,3,55763.77,2026-08-25
+T01707,Cookware Set,Home & Kitchen,Delhi,7,2485.39,2026-01-20
+T01708,Mixer Grinder,Home & Kitchen,Hyderabad,3,3266.91,2026-06-17
+T01709,Olive Oil 1L,Grocery,Hyderabad,2,896.52,2026-10-08
+T01710,Sneakers,Clothing,Pune,14,2699.27,2026-05-23
+T01711,Jeans,Clothing,Mumbai,10,1860.93,2026-02-21
+T01712,Mixer Grinder,Home & Kitchen,Delhi,7,3211.09,2026-03-28
+T01713,Headphones,Electronics,Mumbai,6,2413.37,2026-04-02
+T01714,Tablet,Electronics,Pune,3,17489.1,2026-01-25
+T01715,Football,Sports,Chennai,11,1117.88,2026-02-22
+T01716,Cookware Set,Home & Kitchen,Pune,1,2292.58,2026-01-25
+T01717,Basmati Rice 5kg,Grocery,Mumbai,6,677.87,2026-05-03
+T01718,Laptop,Electronics,Pune,1,54569.26,2026-06-22
+T01719,T-Shirt,Clothing,Pune,15,583.23,2026-02-19
+T01720,Jeans,Clothing,Pune,9,1717.92,2026-02-25
+T01721,Air Fryer,Home & Kitchen,Mumbai,1,6540.34,2026-11-16
+T01722,Yoga Mat,Sports,Mumbai,2,835.11,2026-04-29
+T01723,Headphones,Electronics,Hyderabad,1,2455.84,2026-07-25
+T01724,Mixer Grinder,Home & Kitchen,Delhi,8,3164.54,2026-04-23
+T01725,Air Fryer,Home & Kitchen,Bengaluru,1,6203.56,2026-07-30
+T01726,Yoga Mat,Sports,Pune,2,838.65,2026-10-02
+T01727,Cricket Bat,Sports,Bengaluru,2,2145.43,2026-11-04
+T01728,Tea Pack,Grocery,Bengaluru,13,364.86,2026-03-10
+T01729,Jacket,Clothing,Delhi,11,3667.31,2026-09-04
+T01730,Mixer Grinder,Home & Kitchen,Chennai,10,3234.73,2026-08-18
+T01731,,Sports,Hyderabad,9,1126.6,2026-10-28
+T01732,Smartphone,Electronics,Mumbai,1,20946.67,2026-06-08
+T01733,Basmati Rice 5kg,Grocery,Bengaluru,1,657.78,2026-03-12
+T01734,Olive Oil 1L,Grocery,Hyderabad,7,873.18,2026-04-15
+T01735,Smartphone,Electronics,Hyderabad,3,22931.5,2026-08-16
+T01736,Microwave Oven,Home & Kitchen,Kolkata,3,9289.22,2026-01-21
+T01737,Tea Pack,Grocery,Mumbai,13,360.94,2026-01-13
+T01738,Air Fryer,Home & Kitchen,Hyderabad,3,6332.46,2026-01-28
+T01739,Jeans,Clothing,Bengaluru,7,1819.45,2026-09-24
+T01740,Sneakers,Clothing,Delhi,2,2836.34,2026-09-09
+T01741,T-Shirt,Clothing,Mumbai,3,608.06,2026-04-15
+T01742,Smartphone,Electronics,Kolkata,1,22203.79,2026-05-01
+T01743,Smart Watch,Electronics,Hyderabad,2,8179.99,2026-03-26
+T01744,Jeans,Clothing,Bengaluru,10,1786.32,2026-05-08
+T01745,Cookware Set,Home & Kitchen,Pune,4,2512.25,2026-05-20
+T01746,Basmati Rice 5kg,Grocery,Chennai,6,679.32,2026-07-23
+T01747,Sneakers,Clothing,Hyderabad,9,2783.59,2026-11-09
+T01748,Basmati Rice 5kg,Grocery,Delhi,13,670.77,2026-09-04
+T01749,Olive Oil 1L,Grocery,Kolkata,13,931.86,2026-06-03
+T01750,Cricket Bat,Sports,Chennai,3,2211.63,2026-05-12
+T01751,Olive Oil 1L,Grocery,Kolkata,7,895.82,2026-10-15
+T01752,Basmati Rice 5kg,Grocery,Mumbai,12,639.16,2026-08-29
+T01753,Jeans,Clothing,Hyderabad,14,1710.75,2026-09-14
+T01754,Cookware Set,Home & Kitchen,Hyderabad,7,2377.09,2026-07-22
+T01755,Cookware Set,Home & Kitchen,Delhi,11,2397.49,2026-10-29
+T01756,Basmati Rice 5kg,Grocery,Kolkata,,682.01,2026-07-17
+T01757,Jeans,Clothing,Kolkata,5,1847.33,2026-06-28
+T01758,Tea Pack,Grocery,Hyderabad,12,356.6,2026-01-30
+T01759,Olive Oil 1L,Grocery,Delhi,4,921.21,2026-09-02
+T01760,Mixer Grinder,Home & Kitchen,Bengaluru,11,3263.19,2026-03-17
+T01761,Yoga Mat,Sports,Mumbai,3,835.54,2026-05-11
+T01762,Football,Sports,Delhi,14,1149.7,2026-03-24
+T01763,Laptop,Electronics,Hyderabad,2,55794.19,2026-07-23
+T01764,Cricket Bat,Sports,Mumbai,4,2204.08,2026-08-05
+T01765,Olive Oil 1L,Grocery,Hyderabad,9,917.27,2026-09-30
+T01766,Tea Pack,Grocery,Delhi,7,343.28,2026-02-15
+T01767,Yoga Mat,Sports,Hyderabad,5,825.14,2026-04-18
+T01768,Tea Pack,Grocery,Delhi,3,343.28,2026-09-09
+T01769,Laptop,Electronics,Chennai,2,56505.59,2026-09-26
+T01770,Cookware Set,Home & Kitchen,Hyderabad,6,2320.95,2026-04-06
+T01771,Jeans,Clothing,Chennai,9,1797.56,2026-02-26
+T01772,Cricket Bat,Sports,Pune,1,2130.84,2026-04-04
+T01773,Jacket,Clothing,Chennai,14,3669.03,2026-07-29
+T01774,Cricket Bat,Sports,Bengaluru,3,2281.04,2026-02-10
+T01775,Smart Watch,Electronics,Delhi,1,7699.75,2026-06-25
+T01776,Cricket Bat,Sports,Delhi,11,2195.14,2026-02-21
+T01777,Headphones,Electronics,Pune,1,2562.95,2026-10-26
+T01778,Laptop,Electronics,Kolkata,1,53410.88,2026-07-12
+T01779,Yoga Mat,Sports,Kolkata,8,834.57,2026-06-22
+T01780,Olive Oil 1L,Grocery,Bengaluru,15,888.37,2026-06-25
+T01781,Jacket,Clothing,Delhi,7,3557.78,2026-11-09
+T01782,Air Fryer,Home & Kitchen,Pune,1,6699.08,2026-08-22
+T01783,Tea Pack,Grocery,Delhi,15,361.74,2026-03-13
+T01784,Cricket Bat,Sports,Bengaluru,5,2281.18,2026-05-08
+T01785,Tea Pack,Grocery,Kolkata,14,356.52,2026-09-01
+T01786,Tea Pack,Grocery,Delhi,11,339.08,2026-06-14
+T01787,Mixer Grinder,Home & Kitchen,Hyderabad,12,3350.27,2026-06-16
+T01788,Basmati Rice 5kg,Grocery,Pune,7,656.94,2026-11-10
+T01789,Headphones,Electronics,Hyderabad,15,2481.98,2026-09-01
+T01790,Smart Watch,Electronics,Pune,1,7835.09,2026-03-15
+T01791,Football,Sports,Delhi,12,1131.33,2026-09-16
+T01792,Sneakers,Clothing,Pune,5,2883.11,2026-10-08
+T01793,Basmati Rice 5kg,Grocery,Hyderabad,2,675.77,2026-09-04
+T01794,Cricket Bat,Sports,Delhi,3,2143.54,2026-02-15
+T01795,Tea Pack,Grocery,Chennai,15,333.52,2026-06-17
+T01796,Microwave Oven,Home & Kitchen,Hyderabad,3,9708.22,2026-09-01
+T01797,Smartphone,Electronics,Delhi,3,22930.02,2026-09-09
+T01798,Microwave Oven,Home & Kitchen,Hyderabad,3,9910.19,2026-02-03
+T01799,Cookware Set,Home & Kitchen,Hyderabad,12,2498.44,2026-07-15
+T01800,Yoga Mat,Sports,Delhi,4,824.68,2026-05-13
+T01801,Mixer Grinder,Home & Kitchen,Mumbai,6,3075.64,2026-10-31
+T01802,Tablet,Electronics,Kolkata,2,17761.93,2026-07-14
+T01803,Headphones,Electronics,Pune,9,2390.47,2026-04-08
+T01804,Olive Oil 1L,Grocery,Kolkata,6,883.77,2026-03-06
+T01805,Football,Sports,Kolkata,7,1069.44,2026-01-05
+T01806,Olive Oil 1L,Grocery,Chennai,5,868.02,2026-04-23
+T01807,Basmati Rice 5kg,Grocery,Kolkata,3,656.6,2026-01-18
+T01808,Air Fryer,Home & Kitchen,Bengaluru,3,6501.55,2026-03-05
+T01809,Yoga Mat,Sports,Bengaluru,4,810.49,2026-09-11
+T01810,Basmati Rice 5kg,Grocery,Pune,6,681.27,2026-03-20
+T01811,Jeans,Clothing,Pune,1,1836.07,2026-04-02
+T01812,Tea Pack,Grocery,Delhi,14,346.21,2026-03-23
+T01813,Yoga Mat,Sports,Bengaluru,11,786.99,2026-08-31
+T01814,Olive Oil 1L,Grocery,Bengaluru,12,861.46,2026-05-25
+T01815,Sneakers,Clothing,Pune,6,2687.25,2026-10-25
+T01816,Headphones,Electronics,Mumbai,3,2489.38,2026-10-23
+T01817,Tea Pack,Grocery,Mumbai,15,349.39,2026-03-16
+T01818,Jeans,Clothing,Hyderabad,1,1842.36,2026-07-05
+T01819,Cricket Bat,Sports,Chennai,14,2239.23,2026-03-17
+T01820,Tea Pack,Grocery,Delhi,15,361.96,2026-01-29
+T01821,Cookware Set,Home & Kitchen,Kolkata,1,2323.11,2026-03-02
+T01822,Cookware Set,Home & Kitchen,Mumbai,11,2512.73,2026-07-26
+T01823,Laptop,Electronics,Hyderabad,2,53574.7,2026-06-04
+T01824,Cricket Bat,Sports,Pune,7,2233.62,2026-02-15
+T01825,Tea Pack,Grocery,Bengaluru,11,345.87,2026-08-16
+T01826,Laptop,Electronics,Hyderabad,1,52891.45,2026-09-08
+T01827,Cricket Bat,Sports,Chennai,10,2095.07,2026-10-21
+T01828,Mixer Grinder,Home & Kitchen,Chennai,3,3294.19,2026-07-16
+T01829,Olive Oil 1L,Grocery,Delhi,2,906.43,2026-06-16
+T01830,Cricket Bat,Sports,Chennai,12,2179.17,2026-01-11
+T01831,Football,Sports,Delhi,9,1131.18,2026-09-08
+T01832,Football,Sports,Pune,14,1104.29,2026-03-05
+T01833,T-Shirt,Clothing,Delhi,10,580.84,2026-04-03
+T01834,Yoga Mat,Sports,Mumbai,2,824.04,2026-01-21
+T01835,Cricket Bat,Sports,Bengaluru,2,2233.58,2026-10-15
+T01836,Laptop,Electronics,Bengaluru,3,57639.61,2026-06-02
+T01837,Cricket Bat,Sports,Mumbai,11,2183.07,2026-01-01
+T01838,Mixer Grinder,Home & Kitchen,Hyderabad,9,3342.79,2026-05-31
+T01839,Yoga Mat,Sports,Kolkata,8,771.19,2026-06-10
+T01840,Microwave Oven,Home & Kitchen,Mumbai,3,9678.53,2026-01-23
+T01841,Smartphone,Electronics,Kolkata,1,21211.67,2026-03-10
+T01842,Cricket Bat,Sports,Hyderabad,5,2220.19,2026-03-07
+T01843,Yoga Mat,Sports,Chennai,5,765.95,2026-05-14
+T01844,Sneakers,Clothing,Hyderabad,5,2787.7,2026-08-06
+T01845,Jeans,Clothing,Hyderabad,12,1722.7,2026-05-18
+T01846,Jacket,Clothing,Kolkata,11,3522.27,2026-09-19
+T01847,Sneakers,Clothing,Chennai,6,2890.04,2026-08-11
+T01848,Tablet,Electronics,Kolkata,2,17545.5,2026-03-05
+T01849,Tablet,Electronics,Delhi,2,17832.21,2026-11-24
+T01850,Air Fryer,Home & Kitchen,Bengaluru,1,6680.75,2026-04-26
+T01851,Laptop,Electronics,Delhi,1,54324.36,2026-07-13
+T01852,Smartphone,Electronics,Pune,2,22058.25,2026-10-29
+T01853,Basmati Rice 5kg,Grocery,Pune,12,651.88,2026-10-20
+T01854,Air Fryer,Home & Kitchen,Bengaluru,1,6569.85,2026-03-29
+T01855,Basmati Rice 5kg,Grocery,Kolkata,12,639.94,2026-09-30
+T01856,Yoga Mat,Sports,Delhi,3,798.15,2026-05-13
+T01857,Football,Sports,Chennai,3,1062.1,2026-03-15
+T01858,Football,Sports,Bengaluru,15,1074.41,2026-11-24
+T01859,Sneakers,Clothing,Bengaluru,3,2857.9,2026-08-13
+T01860,Tea Pack,Grocery,Hyderabad,7,342.54,2026-09-24
+T01861,Jacket,Clothing,Chennai,2,3547.47,2026-06-06
+T01862,Mixer Grinder,Home & Kitchen,Delhi,2,3243.1,2026-05-03
+T01863,T-Shirt,Clothing,Chennai,5,575.08,2026-10-11
+T01864,Smart Watch,Electronics,Chennai,3,8141.63,2026-03-11
+T01865,Tea Pack,Grocery,Hyderabad,11,356.48,2026-09-30
+T01866,Smart Watch,Electronics,Hyderabad,1,7611.12,2026-01-04
+T01867,Tea Pack,Grocery,Hyderabad,6,351.2,2026-05-06
+T01868,Football,Sports,Mumbai,10,1112.01,2026-08-18
+T01869,Cricket Bat,Sports,Kolkata,6,2128.46,2026-03-10
+T01870,Mixer Grinder,Home & Kitchen,Bengaluru,7,3175.27,2026-03-29
+T01871,Headphones,Electronics,Pune,4,2603.51,2026-10-04
+T01872,Headphones,Electronics,Mumbai,5,2449.79,2026-05-16
+T01873,Tablet,Electronics,Kolkata,2,17808.52,2026-11-26
+T01874,Smart Watch,Electronics,Bengaluru,2,8314.0,2026-01-30
+T01875,Tablet,Electronics,Delhi,2,17928.64,2026-07-01
+T01876,Headphones,Electronics,Bengaluru,3,2597.55,2026-07-25
+T01877,Laptop,Electronics,Kolkata,1,54619.42,2026-02-13
+T01878,Cricket Bat,Sports,Delhi,15,2180.36,2026-09-07
+T01879,Jacket,Clothing,Bengaluru,7,,2026-07-11
+T01880,Cookware Set,Home & Kitchen,Delhi,9,2494.13,2026-05-18
+T01881,Tea Pack,Grocery,Bengaluru,3,361.88,2026-03-13
+T01882,Basmati Rice 5kg,Grocery,Delhi,14,640.85,2026-04-12
+T01883,Jacket,Clothing,Hyderabad,7,3339.09,2026-08-04
+T01884,Mixer Grinder,Home & Kitchen,Hyderabad,4,3091.3,2026-09-03
+T01885,Mixer Grinder,Home & Kitchen,Pune,9,3174.75,2026-09-11
+T01886,Jacket,Clothing,Kolkata,13,3587.88,2026-07-24
+T01887,Basmati Rice 5kg,Grocery,Mumbai,2,624.63,2026-01-11
+T01888,Jacket,Clothing,Delhi,13,3500.0,2026-05-02
+T01889,Cookware Set,Home & Kitchen,Chennai,12,2514.35,2026-01-05
+T01890,Olive Oil 1L,Grocery,Mumbai,2,880.4,2026-08-08
+T01891,Cricket Bat,Sports,Bengaluru,3,2250.43,2026-05-08
+T01892,Headphones,Electronics,Mumbai,4,2623.56,2026-08-08
+T01893,Tea Pack,Grocery,Kolkata,2,359.9,2026-09-15
+T01894,Jeans,Clothing,Hyderabad,10,1888.66,2026-11-19
+T01895,Jeans,Clothing,Bengaluru,7,1731.68,2026-01-20
+T01896,Jeans,Clothing,Delhi,10,1786.73,2026-04-13
+T01897,Smart Watch,Electronics,Mumbai,2,7925.84,2026-11-21
+T01898,Jacket,Clothing,Chennai,1,3474.13,2026-09-19
+T01899,Headphones,Electronics,Bengaluru,6,2402.51,2026-05-24
+T01900,Basmati Rice 5kg,Grocery,Delhi,1,638.29,2026-04-04
+T01901,Laptop,Electronics,Bengaluru,2,55882.37,2026-04-19
+T01902,Olive Oil 1L,Grocery,Mumbai,2,936.76,2026-08-09
+T01903,Cookware Set,Home & Kitchen,Delhi,5,2367.26,2026-02-27
+T01904,Tablet,Electronics,Bengaluru,1,18486.83,2026-06-19
+T01905,Air Fryer,Home & Kitchen,Kolkata,2,6329.86,2026-04-18
+T01906,Basmati Rice 5kg,Grocery,Hyderabad,3,675.17,2026-11-19
+T01907,Cricket Bat,Sports,Mumbai,15,2099.03,2026-04-08
+T01908,Basmati Rice 5kg,Grocery,Bengaluru,9,622.37,2026-11-13
+T01909,Cookware Set,Home & Kitchen,Hyderabad,4,2517.51,2026-10-01
+T01910,T-Shirt,Clothing,Hyderabad,7,577.67,2026-10-09
+T01911,Air Fryer,Home & Kitchen,Hyderabad,2,6756.69,2026-11-19
+T01912,Smart Watch,Electronics,Kolkata,2,7654.17,2026-09-26
+T01913,Smartphone,Electronics,Bengaluru,3,22218.14,2026-03-08
+T01914,Tablet,Electronics,Hyderabad,3,17209.43,2026-04-08
+T01915,Olive Oil 1L,Grocery,Delhi,14,916.62,2026-09-20
+T01916,Sneakers,Clothing,Pune,7,2870.2,2026-10-15
+T01917,Olive Oil 1L,Grocery,Delhi,4,909.65,2026-04-05
+T01918,Jeans,Clothing,Chennai,1,1816.58,2026-09-20
+T01919,Football,Sports,Pune,5,1124.26,2026-06-05
+T01920,Jacket,Clothing,Mumbai,9,3572.89,2026-03-02
+T01921,T-Shirt,Clothing,Hyderabad,5,602.01,2026-01-21
+T01922,Jacket,Clothing,Hyderabad,5,3649.54,2026-01-27
+T01923,Jeans,Clothing,Hyderabad,1,1806.23,2026-06-27
+T01924,Yoga Mat,Sports,Bengaluru,12,785.96,2026-10-09
+T01925,Sneakers,Clothing,Delhi,5,2911.53,2026-06-16
+T01926,Headphones,Electronics,Bengaluru,5,2429.82,2026-04-01
+T01927,Tablet,Electronics,Hyderabad,3,18283.17,2026-02-24
+T01928,Tea Pack,Grocery,Kolkata,11,341.51,2026-11-21
+T01929,Cricket Bat,Sports,Bengaluru,4,2269.71,2026-06-16
+T01930,Sneakers,Clothing,Bengaluru,4,2703.58,2026-08-11
+T01931,Sneakers,Clothing,Mumbai,3,2686.23,2026-08-24
+T01932,Jeans,Clothing,Hyderabad,12,1812.54,2026-04-03
+T01933,Mixer Grinder,Home & Kitchen,Pune,15,3139.25,2026-04-01
+T01934,Tea Pack,Grocery,Delhi,2,353.77,2026-03-15
+T01935,Basmati Rice 5kg,Grocery,Delhi,11,647.08,2026-07-26
+T01936,Cricket Bat,Sports,Kolkata,13,2249.89,2026-01-07
+T01937,Smart Watch,Electronics,Pune,1,7907.19,2026-01-07
+T01938,Smartphone,Electronics,Mumbai,1,21446.35,2026-05-18
+T01939,Cricket Bat,Sports,Kolkata,1,2264.33,2026-02-24
+T01940,Mixer Grinder,Home & Kitchen,Chennai,8,3104.74,2026-10-16
+T01941,Jacket,Clothing,Delhi,3,3441.11,2026-05-05
+T01942,Football,Sports,Delhi,9,1074.42,2026-03-05
+T01943,Laptop,Electronics,Pune,1,55245.53,2026-09-19
+T01944,Basmati Rice 5kg,Grocery,Mumbai,4,617.58,2026-01-13
+T01945,Olive Oil 1L,Grocery,Mumbai,11,868.26,2026-05-27
+T01946,Tea Pack,Grocery,Chennai,14,363.45,2026-02-27
+T01947,T-Shirt,Clothing,Delhi,5,583.47,2026-07-02
+T01948,Yoga Mat,Sports,Delhi,15,769.47,2026-02-13
+T01949,Cricket Bat,Sports,Kolkata,9,2129.17,2026-06-21
+T01950,,Clothing,Kolkata,11,2702.06,2026-06-04
+T01951,Air Fryer,Home & Kitchen,Hyderabad,2,6744.01,2026-09-13
+T01952,Air Fryer,Home & Kitchen,Pune,3,6701.97,2026-02-09
+T01953,Smartphone,Electronics,Mumbai,1,22611.12,2026-06-13
+T01954,Olive Oil 1L,Grocery,Pune,13,919.92,2026-09-02
+T01955,Laptop,Electronics,Mumbai,3,55428.14,2026-05-23
+T01956,Headphones,Electronics,Bengaluru,3,2623.69,2026-07-17
+T01957,Cookware Set,Home & Kitchen,Kolkata,12,2381.72,2026-07-31
+T01958,Microwave Oven,Home & Kitchen,Chennai,3,9787.03,2026-05-06
+T01959,Tea Pack,Grocery,Kolkata,9,349.9,2026-09-10
+T01960,Cricket Bat,Sports,Kolkata,10,2174.62,2026-08-04
+T01961,Football,Sports,Mumbai,4,1134.24,2026-02-14
+T01962,Mixer Grinder,Home & Kitchen,Bengaluru,14,3105.05,2026-01-09
+T01963,Yoga Mat,Sports,Delhi,15,836.61,2026-02-26
+T01964,Air Fryer,Home & Kitchen,Chennai,1,6726.69,2026-05-31
+T01965,Sneakers,Clothing,Delhi,14,2727.9,2026-04-25
+T01966,T-Shirt,Clothing,Chennai,12,627.72,2026-03-15
+T01967,Smart Watch,Electronics,Hyderabad,3,7897.35,2026-02-24
+T01968,Cricket Bat,Sports,Delhi,10,2194.9,2026-03-22
+T01969,Jacket,Clothing,Delhi,4,3374.45,2026-02-09
+T01970,Yoga Mat,Sports,Hyderabad,3,771.98,2026-08-29
+T01971,Jacket,Clothing,Chennai,12,3489.56,2026-06-22
+T01972,Headphones,Electronics,Delhi,1,2402.82,2026-11-25
+T01973,Cricket Bat,Sports,Pune,1,2200.72,2026-07-22
+T01974,Tea Pack,Grocery,Hyderabad,8,365.69,2026-10-11
+T01975,Air Fryer,Home & Kitchen,Bengaluru,2,6636.08,2026-03-22
+T01976,Tablet,Electronics,Chennai,1,17779.61,2026-04-19
+T01977,Cricket Bat,Sports,Kolkata,3,2138.16,2026-10-14
+T01978,Smart Watch,Electronics,Chennai,3,7981.93,2026-11-25
+T01979,Basmati Rice 5kg,Grocery,Mumbai,6,621.05,2026-08-06
+T01980,Mixer Grinder,Home & Kitchen,Pune,6,3073.41,2026-11-05
+T01981,Mixer Grinder,Home & Kitchen,Delhi,3,3116.65,2026-10-05
+T01982,Smartphone,Electronics,Kolkata,2,22213.64,2026-04-07
+T01983,T-Shirt,Clothing,Kolkata,2,584.42,2026-10-19
+T01984,Tablet,Electronics,Delhi,2,18875.69,2026-01-24
+T01985,Mixer Grinder,Home & Kitchen,Pune,1,3341.92,2026-07-02
+T01986,Cookware Set,Home & Kitchen,Hyderabad,6,2400.05,2026-07-20
+T01987,Microwave Oven,Home & Kitchen,Chennai,1,9692.52,2026-06-19
+T01988,Cricket Bat,Sports,Delhi,13,2200.48,2026-03-18
+T01989,Yoga Mat,Sports,Bengaluru,14,798.16,2026-01-20
+T01990,Jeans,Clothing,Delhi,2,1832.83,2026-11-17
+T01991,Jeans,Clothing,Pune,11,1855.35,2026-03-14
+T01992,Jacket,Clothing,Bengaluru,3,3481.62,2026-06-23
+T01993,Cookware Set,Home & Kitchen,Mumbai,12,2289.6,2026-07-18
+T01994,T-Shirt,Clothing,Chennai,10,627.48,2026-11-18
+T01995,Laptop,Electronics,Pune,2,53034.42,2026-10-08
+T01996,Smart Watch,Electronics,Bengaluru,2,7675.29,2026-03-28
+T01997,T-Shirt,Clothing,Delhi,6,586.81,2026-06-30
+T01998,Smartphone,Electronics,Chennai,2,22463.44,2026-05-13
+T01999,Cookware Set,Home & Kitchen,Kolkata,3,2436.07,2026-03-05
+T02000,Basmati Rice 5kg,Grocery,Chennai,5,641.13,2026-07-25
